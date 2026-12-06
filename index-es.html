@@ -474,9 +474,14 @@ document.getElementById("fb-form").addEventListener("submit",async function(e){e
   for(var i=0;i<vs.length;i++) h+='<span class="alg-v">'+vs[i]+'</span>';
   el.innerHTML=pre+'<span class="alg"><span class="alg-br">{</span><span class="alg-col">'+h+'</span></span>'+post;
   var v=el.querySelectorAll('.alg-v'), br=el.querySelector('.alg-br');
-  for(var j=0;j<v.length;j++)(function(s,t){ setTimeout(function(){ s.classList.add('in'); },t); })(v[j],300+j*450);
-  setTimeout(function(){ for(var j=0;j<v.length;j++) v[j].classList.add(j===k?'on':'off'); br.style.opacity=0; },2300);
-  setTimeout(function(){ el.classList.add('fade'); setTimeout(function(){ el.textContent=pre+vs[k]+post; el.classList.remove('fade'); },350); },3100);
+  function play(){
+    for(var j=0;j<v.length;j++)(function(s,t){ setTimeout(function(){ s.classList.add('in'); },t); })(v[j],200+j*600);
+    setTimeout(function(){ for(var j=0;j<v.length;j++) v[j].classList.add(j===k?'on':'off'); br.style.opacity=0; },3400);
+    setTimeout(function(){ el.classList.add('fade'); setTimeout(function(){ el.textContent=pre+vs[k]+post; el.classList.remove('fade'); },350); },4400);
+  }
+  var started=false; function go(){ if(started)return; started=true; setTimeout(play,800); }
+  (document.fonts&&document.fonts.ready?document.fonts.ready:Promise.resolve()).then(function(){ if(document.readyState==='complete')go(); else window.addEventListener('load',go); });
+  setTimeout(go,4000);
 })();
 </script>
 </body>
