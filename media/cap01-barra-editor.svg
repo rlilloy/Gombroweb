@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 110" width="620" height="110" font-family="Segoe UI, Arial, sans-serif">
+  <!-- Esquema provisorio: barra del editor con el botón Ficha -->
+  <rect width="620" height="110" rx="8" fill="#141414"/>
+<defs><filter id="sketch" x="-2%" y="-2%" width="104%" height="104%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="2.6"/></filter></defs>
+  <g filter="url(#sketch)">
+  <rect x="10" y="14" width="600" height="40" fill="#1b1b1b" stroke="#333"/>
+  <rect x="190" y="28" width="12" height="12" fill="#bbb"/>
+  <line x1="210" y1="34" x2="330" y2="34" stroke="#555" stroke-width="3"/>
+  <circle cx="318" cy="34" r="6" fill="#999"/>
+  <text x="362" y="39" fill="#aaa" font-size="13">▣</text>
+  <text x="390" y="39" fill="#aaa" font-size="13">⬒</text>
+  <rect x="418" y="23" width="54" height="22" rx="3" fill="none" stroke="#e8b93c"/>
+  <text x="445" y="39" fill="#e8b93c" font-size="12" text-anchor="middle">Ficha</text>
+  <circle cx="586" cy="34" r="12" fill="#222" stroke="#444"/>
+  <text x="586" y="39" fill="#aaa" font-size="13" text-anchor="middle">?</text>
+  <g fill="#e8b93c" font-size="11" text-anchor="middle">
+    <text x="260" y="80">1</text><text x="366" y="80">2</text><text x="394" y="80">3</text><text x="445" y="80">4</text><text x="586" y="80">5</text>
+  </g>
+  <text x="310" y="100" fill="#888" font-size="10.5" text-anchor="middle">1 ancho de hoja · 2 división horizontal · 3 división vertical · 4 Ficha · 5 ayuda</text>
+  </g>
+  <text x="99%" y="97%" fill="#555" font-size="9" text-anchor="end" font-style="italic">boceto</text>
+</svg>

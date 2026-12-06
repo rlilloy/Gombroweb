@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 260" width="620" height="260" font-family="Segoe UI, Arial, sans-serif">
+  <!-- Esquema provisorio: la ficha al pasar el mouse -->
+  <rect width="620" height="260" rx="8" fill="#141414"/>
+<defs><filter id="sketch" x="-2%" y="-2%" width="104%" height="104%"><feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="2.6"/></filter></defs>
+  <g filter="url(#sketch)">
+  <rect x="10" y="10" width="220" height="240" fill="#1c1c1c" stroke="#333"/>
+  <text x="22" y="34" fill="#888" font-size="10" letter-spacing="1">MANUSCRITO</text>
+  <text x="34" y="62" fill="#ccc" font-size="12">1. Prólogo</text>
+  <rect x="11" y="74" width="218" height="26" fill="#2a2a2a"/>
+  <text x="34" y="92" fill="#fff" font-size="12">2. White Fish</text>
+  <text x="34" y="122" fill="#ccc" font-size="12">3. Children of the Mist</text>
+  <text x="34" y="150" fill="#ccc" font-size="12">4. Apprentice of Man</text>
+  <!-- cursor -->
+  <path d="M 150 84 L 150 104 L 155 99 L 159 108 L 162 107 L 158 98 L 165 98 Z" fill="#fff" stroke="#000" stroke-width="1"/>
+  <!-- ficha flotante -->
+  <rect x="242" y="66" width="340" height="128" rx="3" fill="#fbf8f0"/>
+  <line x1="242" y1="92" x2="582" y2="92" stroke="#e3b6b6"/>
+  <text x="254" y="85" fill="#2a2a2a" font-size="12" font-weight="bold">White Fish</text>
+  <text x="254" y="114" fill="#333" font-size="11">At the inn they were… It must have been midnight</text>
+  <text x="254" y="130" fill="#333" font-size="11">when the blind young woman, sent by the King,</text>
+  <text x="254" y="146" fill="#333" font-size="11">entered Kristóbal’s room. …softly until he</text>
+  <text x="254" y="162" fill="#333" font-size="11">reaches her entrails.</text>
+  <text x="254" y="182" fill="#7a6a48" font-size="10">Kolón · Amaunac · woman · breasts · young</text>
+  <text x="410" y="230" fill="#888" font-size="11" text-anchor="middle">Medio segundo con el mouse encima → aparece la ficha</text>
+  </g>
+  <text x="99%" y="97%" fill="#555" font-size="9" text-anchor="end" font-style="italic">boceto</text>
+</svg>
