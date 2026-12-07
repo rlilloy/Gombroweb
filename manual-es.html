@@ -422,7 +422,7 @@
 <p><strong><a href="#parte-iii--mirar-la-novela-desde-arriba">PARTE III — Mirar la novela desde arriba</a></strong></p>
 <ul>
 <li><a href="#14--hashtags-y-filtros">14 — Hashtags y filtros</a></li>
-<li><a href="#15--vista-de-mi-libro-en-un-gr%C3%A1fico-">15 — Vista de mi libro en un gráfico ★</a></li>
+<li><a href="#15--cronos-mi-libro-en-el-tiempo-">15 — Cronos: mi libro en el tiempo ★</a></li>
 <li><a href="#16--resumen-extractivo-">16 — Resumen extractivo ★</a></li>
 </ul>
 <p><strong><a href="#parte-iv--experimentar">PARTE IV — Experimentar</a></strong></p>
@@ -542,6 +542,7 @@ Tienes dos paneles más: las fichas, a la derecha, para ver los resúmenes de es
 <p>Importar un manuscrito que puede estar en formato doc o markdown (md). Gombro asume como estructura del mismo su orden en capítulos que este tenga (la división por títulos 1, 2, 3 y siempre toma como capítulo a los títulos 1).</p>
 </li>
 </ol>
+<p>Si ya tienes proyectos, cada vez que abres Gombro ves la lista para elegir uno. Al entrar a un proyecto, vuelves a la última sesión en la que estabas trabajando.</p>
 <h3 id="sesión">Sesión</h3>
 <p><img src="media/cap01-sesion-nueva.png" alt="Abrir una sesión nueva — Ctrl+N o el signo + en la barra superior"></p>
 <p>La sesión es cuando arrancamos a escribir y que podemos no saber en qué terminará. Luego se podrá convertir en un capítulo del libro.</p>
@@ -600,7 +601,7 @@ Tienes dos paneles más: las fichas, a la derecha, para ver los resúmenes de es
     │
     ├── hashtag
     ├── destino de baraja
-    └── nodo de grafo
+    └── nodo de Cronos
 </code></pre>
 <p>Los párrafos van dejando una huella de versiones que siempre podemos recuperar.</p>
 <p>En los párrafos pueden haber:</p>
@@ -613,7 +614,7 @@ Tienes dos paneles más: las fichas, a la derecha, para ver los resúmenes de es
 <p><img src="media/cap01-baraja-destino.png" alt="Destino de baraja — mezclar párrafos para experimentar"></p>
 </li>
 <li>
-<p>Nodo de grafo: cuando hacemos el mapa cronológico de la novela, cuando hacemos clic en un nodo este nos lleva a un párrafo donde aparece la palabra clave (después lo explicamos bien pero no es difícil porque ya manejamos intuitivamente este concepto).</p>
+<p>Nodo de Cronos: cuando hacemos el mapa cronológico de la novela, cuando hacemos clic en un nodo este nos lleva a un párrafo donde aparece la palabra clave (después lo explicamos bien pero no es difícil porque ya manejamos intuitivamente este concepto).</p>
 </li>
 </ol>
 <hr>
@@ -839,6 +840,21 @@ Tienes dos paneles más: las fichas, a la derecha, para ver los resúmenes de es
 </li>
 <li>
 <p><strong>🌿 Senderear desde aquí</strong> — crea un sendero narrativo que se bifurca desde este párrafo. Ver <a href="#17--senderos-laberintos-narrativos-">Capítulo 17</a>.</p>
+</li>
+<li>
+<p><strong>Evento…</strong> — asigna el párrafo (o los párrafos de la selección) a un evento de la historia. Ver <a href="#eventos-los-tramos-de-la-historia">Eventos</a>.</p>
+</li>
+<li>
+<p><strong>Personaje…</strong> — asigna a mano un personaje al párrafo, útil cuando está pero no se lo nombra. Ver <a href="#personajes">Personajes</a>.</p>
+</li>
+<li>
+<p><strong>Agregar como personaje</strong> — con un nombre seleccionado en el texto, lo agrega a la lista de personajes del proyecto.</p>
+</li>
+<li>
+<p><strong>Dividir en el cursor</strong> (<code>Ctrl+Shift+K</code>) — parte la sesión en dos: todo lo que está después del cursor pasa a una sesión nueva justo debajo, en la misma carpeta, con el nombre de la original más &quot;-1&quot;, lista para renombrar.</p>
+</li>
+<li>
+<p><strong>Nueva sesión con la selección</strong> (<code>Alt+Shift+K</code>) — mueve los párrafos seleccionados a una sesión nueva debajo de la actual, nombrada con sus primeras palabras.</p>
 </li>
 </ul>
 <h2 id="modo-párrafo-y-modo-frase">Modo párrafo y modo frase</h2>
@@ -1149,7 +1165,7 @@ escribes → punto [.] → se bloquea → se abre la siguiente
 <p><strong>Manuscrito</strong> — la novela. Es lo único que va al compilado, a Kerouac, a los resúmenes del proyecto y a las estadísticas.</p>
 </li>
 <li>
-<p><strong>Investigación</strong> — para todo lo que acompaña la escritura pero no es la novela: fichas de personajes, notas de mundo, citas, fuentes. Sus sesiones <strong>aparecen en la búsqueda y en el grafo</strong> (si buscas el nombre de un personaje, te trae también su ficha), pero <strong>no se compilan</strong>. Para guardar algo ahí, arrastra la sesión sobre Investigación o usa <strong>Mover a carpeta: Investigación</strong>. Clic derecho sobre ella → <strong>Nueva sesión en Investigación</strong>.</p>
+<p><strong>Investigación</strong> — para todo lo que acompaña la escritura pero no es la novela: fichas de personajes, notas de mundo, citas, fuentes. Sus sesiones <strong>aparecen en la búsqueda y en Cronos</strong> (si buscas el nombre de un personaje, te trae también su ficha), pero <strong>no se compilan</strong>. Para guardar algo ahí, arrastra la sesión sobre Investigación o usa <strong>Mover a carpeta: Investigación</strong>. Clic derecho sobre ella → <strong>Nueva sesión en Investigación</strong>.</p>
 </li>
 <li>
 <p><strong>Basura</strong> — borrar una sesión o una carpeta <strong>no la destruye: la mueve a la Basura</strong>. Ahí queda, visible, hasta que tú decidas. Nada se borra solo, ni a los 30 días ni nunca.</p>
@@ -1279,6 +1295,15 @@ escribes → punto [.] → se bloquea → se abre la siguiente
 </table>
 <p>Lo vas armando sobre la marcha: agregas un personaje cuando aparece y le sumas sinónimos cuando quieras. Se guarda solo. Cada proyecto tiene sus propios personajes: los de una novela no aparecen en otra.</p>
 <p><strong>Para qué sirve:</strong> las fichas priorizan las frases donde aparecen tus personajes, y en las palabras clave los personajes van primero, con su nombre principal. Si en una escena dice &quot;Kristóbal&quot; y &quot;el Almirante&quot;, la ficha muestra <strong>Kolón</strong>. Los sinónimos de varias palabras se buscan enteros: &quot;el Almirante&quot; no coincide con &quot;almirantazgo&quot;.</p>
+<p><strong>Otras formas de agregar personajes:</strong></p>
+<ul>
+<li>En el editor, selecciona un nombre → clic derecho → <strong>Agregar como personaje</strong>.</li>
+<li>Clic derecho sobre una carpeta, sesión o párrafo → <strong>Personaje…</strong> → escribe el nombre abajo y presiona Enter.</li>
+</ul>
+<p><strong>Asignar un personaje a mano.</strong> Gombro reconoce a un personaje donde aparece su nombre o un sinónimo. Cuando está en una escena sin ser nombrado (&quot;Ella abrió la puerta&quot;), asígnalo tú: clic derecho sobre el párrafo, la sesión o la carpeta → <strong>Personaje…</strong> → marca con ✓. En el editor, el párrafo asignado muestra la carita del personaje al final.</p>
+<p><strong>Las caritas en el Explorador.</strong> Cada personaje tiene una carita (🙂, 😎, 🤓…). Las carpetas y sesiones muestran a la derecha las caritas de los personajes que aparecen en ellas, y cada párrafo, a la izquierda; si son más de tres, se ve &quot;+N&quot;. Al pasar el mouse aparecen sus nombres. Cuenta tanto el nombre en el texto como lo asignado a mano.</p>
+<p><strong>Borrar un personaje.</strong> En la ventana Personajes, toca la <strong>×</strong> a la izquierda del nombre y confirma. Se borran también sus asignaciones a mano. Gombro no deja crear dos personajes con el mismo nombre en un proyecto.</p>
+<p>Los personajes también se ven en Cronos. Ver <a href="#personajes-en-cronos">Personajes en Cronos</a>.</p>
 <h2 id="la-ficha-al-pasar-el-mouse">La ficha al pasar el mouse</h2>
 <p>Deja el mouse medio segundo sobre una sesión o una carpeta del Explorador y aparece su título con su ficha al lado, como en Scrivener. Funciona también sobre los resultados de una búsqueda, de una colección o de un #hashtag. Es la forma más rápida de recordar de qué trata una escena sin abrirla.</p>
 <p><img src="media/cap05-hover.svg" alt="La ficha al pasar el mouse"></p>
@@ -1335,6 +1360,12 @@ escribes → punto [.] → se bloquea → se abre la siguiente
 </li>
 <li>
 <p><strong>Abarajar</strong> — reordena al azar los párrafos de la sesión, sin mezclar su texto. Ver <a href="#18--baraja-y-cut-up-">Capítulo 18</a>.</p>
+</li>
+<li>
+<p><strong>Evento…</strong> — asigna la sesión (o las seleccionadas) a un evento de la historia. Ver <a href="#eventos-los-tramos-de-la-historia">Eventos</a>.</p>
+</li>
+<li>
+<p><strong>Personaje…</strong> — asigna a mano un personaje a la sesión. Ver <a href="#personajes">Personajes</a>.</p>
 </li>
 <li>
 <p><strong>Deshacer mezcla</strong> — vuelve los párrafos al orden que tenían antes de abarajar.</p>
@@ -1916,7 +1947,7 @@ instrucciones
 <h2 id="11--modo-schrödinger-">11 — Modo Schrödinger ★</h2>
 <p><strong>En este capítulo:</strong></p>
 <ul>
-<li><a href="#qu%C3%A9-es-texto-en-estado-cu%C3%A1ntico">¿Qué es texto en estado cuántico?</a></li>
+<li><a href="#qu%C3%A9-es-texto-en-animaci%C3%B3n-suspendida">¿Qué es texto en animación suspendida?</a></li>
 <li><a href="#c%C3%B3mo-tachar-texto">Cómo tachar texto</a></li>
 <li><a href="#el-bot%C3%B3n--schr%C3%B6dinger">El botón ⚛ Schrödinger</a></li>
 <li><a href="#la-lista-schr%C3%B6dinger">La lista Schrödinger</a></li>
@@ -1925,8 +1956,14 @@ instrucciones
 <li><a href="#referencia-1">Referencia</a></li>
 </ul>
 <p>En 1935 Erwin Schrödinger describió un gato encerrado en una caja: sin abrir la caja, el gato está simultáneamente vivo <em>y</em> muerto. Solo al observarlo colapsa en uno de los dos estados.</p>
-<p>El Modo Schrödinger de Gombro aplica esa lógica al texto: hay fragmentos que todavía no son ni una cosa ni la otra. Están escritos, pero no decididos.</p>
-<h2 id="qué-es-texto-en-estado-cuántico">¿Qué es texto en estado cuántico?</h2>
+<p>El Modo Schrödinger de Gombro aplica esa lógica al texto: hay fragmentos que todavía no son ni una cosa ni la otra. Están escritos, pero no decididos. A eso lo llamamos texto en <strong>animación suspendida</strong>: está vivo, pero detenido, como el gato en la caja, hasta que tú decides.</p>
+<blockquote>
+<p><em>«Todo anhela conocer un asombro<br>
+no un alfabeto nuevo, no<br>
+una simulante escritura».</em></p>
+<p>— Arturo Carrera, <em>Animaciones suspendidas</em></p>
+</blockquote>
+<h2 id="qué-es-texto-en-animación-suspendida">¿Qué es texto en animación suspendida?</h2>
 <p>En Gombro, un párrafo está en estado Schrödinger cuando contiene alguno de estos elementos:</p>
 <table>
 <thead>
@@ -1983,7 +2020,7 @@ instrucciones
 <p>El <strong>indicador</strong> se actualiza automáticamente cuando cambias de proyecto o guardas</p>
 </li>
 <li>
-<p>Haz <strong>clic</strong> para ver la lista de párrafos en estado cuántico</p>
+<p>Haz <strong>clic</strong> para ver la lista de párrafos en animación suspendida</p>
 </li>
 <li>
 <p>Haz clic en cualquier párrafo del resultado para ir directo a él en el editor</p>
@@ -2273,23 +2310,25 @@ cursor en Capítulo Dos             Explorador
 </tbody>
 </table>
 <hr>
-<h2 id="15--vista-de-mi-libro-en-un-gráfico-">15 — Vista de mi libro en un gráfico ★</h2>
+<h2 id="15--cronos-mi-libro-en-el-tiempo-">15 — Cronos: mi libro en el tiempo ★</h2>
 <p><strong>En este capítulo:</strong></p>
 <ul>
-<li><a href="#c%C3%B3mo-leer-el-grafo">Cómo leer el grafo</a></li>
+<li><a href="#c%C3%B3mo-leer-cronos">Cómo leer Cronos</a></li>
 <li><a href="#filtro-por-palabras-clave">Filtro por palabras clave</a></li>
 <li><a href="#colores-y-mitades-varias-palabras-clave-a-la-vez">Colores y mitades: varias palabras clave a la vez</a></li>
 <li><a href="#combinar-palabras-clave-y--o">Combinar palabras clave: Y / O</a></li>
 <li><a href="#%C3%B3rbita-de-p%C3%A1rrafos">Órbita de párrafos</a></li>
 <li><a href="#subrayado-en-el-editor">Subrayado en el Editor</a></li>
-<li><a href="#controles-del-grafo">Controles del grafo</a></li>
+<li><a href="#eventos-los-tramos-de-la-historia">Eventos: los tramos de la historia</a></li>
+<li><a href="#personajes-en-cronos">Personajes en Cronos</a></li>
+<li><a href="#controles-de-cronos">Controles de Cronos</a></li>
 </ul>
 <blockquote>
 <p><em>Tu proyecto completo de un vistazo. Todas las sesiones como nodos — filtrá por palabra clave para ver dónde vive cada tema.</em></p>
 </blockquote>
-<p><img src="media/cap18-grafo.png" alt="Grafo — el proyecto completo (75 sesiones) en espiral, con los chips #kolón y #mercedes activos"></p>
-<p>En el Explorador, haz clic en la pestaña <strong>GRAPH</strong>. Gombro carga automáticamente todas las sesiones del proyecto como nodos dispuestos en espiral. El tamaño de cada nodo refleja la cantidad de párrafos de esa sesión.</p>
-<h2 id="cómo-leer-el-grafo">Cómo leer el grafo</h2>
+<p><img src="media/cap18-grafo.png" alt="Cronos — el proyecto completo (75 sesiones) en espiral, con los chips #kolón y #mercedes activos"></p>
+<p>En el Explorador, haz clic en la pestaña <strong>Cronos</strong> (o escribe <code>cronos</code> en la Terminal). Gombro carga todas las sesiones del proyecto como nodos dispuestos en espiral, en el orden del libro, y deja el editor a la vista para que vayas de un nodo a su texto sin cambiar de pantalla. El tamaño de cada nodo refleja la cantidad de párrafos de esa sesión.</p>
+<h2 id="cómo-leer-cronos">Cómo leer Cronos</h2>
 <p>Cada nodo es una sesión: <strong>más grande = más párrafos</strong>. Las líneas unen las sesiones en su orden dentro del proyecto. La barra superior muestra el total — por ejemplo <em>&quot;75 sesiones · clic para abrir · hover para ver el nombre&quot;</em>.</p>
 <ul>
 <li>
@@ -2300,7 +2339,7 @@ cursor en Capítulo Dos             Explorador
 </li>
 </ul>
 <h2 id="filtro-por-palabras-clave">Filtro por palabras clave</h2>
-<p>La barra de búsqueda del grafo sirve para encontrar sesiones por contenido:</p>
+<p>La barra de búsqueda de Cronos sirve para encontrar sesiones por contenido:</p>
 <ol>
 <li>
 <p>Escribe una palabra en la barra → Enter o clic en <strong>+</strong></p>
@@ -2315,7 +2354,7 @@ cursor en Capítulo Dos             Explorador
 <p>Las que no coinciden se atenúan</p>
 </li>
 <li>
-<p>Al volver a abrir el grafo, las keywords se activan automáticamente</p>
+<p>Al volver a abrir Cronos, las keywords se activan automáticamente</p>
 </li>
 </ol>
 <h2 id="colores-y-mitades-varias-palabras-clave-a-la-vez">Colores y mitades: varias palabras clave a la vez</h2>
@@ -2348,7 +2387,7 @@ cursor en Capítulo Dos             Explorador
    ● chip activo (con color)      ○ chip desactivado (gris)
 </code></pre>
 <h2 id="órbita-de-párrafos">Órbita de párrafos</h2>
-<p><img src="media/cap18-grafo-orbita.png" alt="Grafo — una sesión expandida en su órbita de párrafos (los que contienen la keyword) junto al editor"></p>
+<p><img src="media/cap18-grafo-orbita.png" alt="Cronos — una sesión expandida en su órbita de párrafos (los que contienen la keyword) junto al editor"></p>
 <p>Con keywords activas, haz clic en una sesión destacada para ver qué párrafos específicos contienen la palabra:</p>
 <ul>
 <li>
@@ -2362,9 +2401,33 @@ cursor en Capítulo Dos             Explorador
 </li>
 </ul>
 <h2 id="subrayado-en-el-editor">Subrayado en el Editor</h2>
-<p>Cuando haces clic en una esfera o en un párrafo del grafo, Gombro abre esa sesión en el Editor y <strong>subraya todas las palabras clave activas</strong> dentro del texto (no solo una), para que las ubiques de inmediato.</p>
-<p><img src="media/cap18-grafo-editor.png" alt="Editor — al abrir desde el grafo, la sesión se abre en el punto y las keywords quedan subrayadas en el texto"></p>
-<h2 id="controles-del-grafo">Controles del grafo</h2>
+<p>Cuando haces clic en una esfera o en un párrafo de Cronos, Gombro abre esa sesión en el Editor y <strong>subraya todas las palabras clave activas</strong> dentro del texto (no solo una), para que las ubiques de inmediato.</p>
+<p><img src="media/cap18-grafo-editor.png" alt="Editor — al abrir desde Cronos, la sesión se abre en el punto y las keywords quedan subrayadas en el texto"></p>
+<h2 id="eventos-los-tramos-de-la-historia">Eventos: los tramos de la historia</h2>
+<p>Un <strong>evento</strong> es un tramo de tiempo de tu historia: &quot;La batalla&quot;, &quot;El viaje a la venta&quot;, &quot;Los molinos&quot;. No tiene que ir en orden: un capítulo puede recordar una batalla pasada o anticipar una que todavía no ocurrió. Por eso el evento no depende del lugar del texto, sino de lo que tú le asignas.</p>
+<p><strong>Cómo asignar un evento.</strong> Clic derecho → <strong>Evento…</strong> sobre:</p>
+<ul>
+<li>una <strong>carpeta</strong> del Explorador (abarca todas sus sesiones),</li>
+<li>una o varias <strong>sesiones</strong> (con selección múltiple, a todas juntas),</li>
+<li>uno o varios <strong>párrafos</strong>, en el editor o en el outline expandido del Explorador.</li>
+</ul>
+<p>Se abre la ventana de eventos: marca con ✓ los que correspondan o escribe uno nuevo abajo y presiona Enter para crearlo y asignarlo de una vez. Cada evento tiene un color y un ícono propio (●, ▲, ■…). Con ✎ lo renombras o le cambias el color; con <strong>×</strong> lo borras de todo el proyecto.</p>
+<p>En el Explorador, las carpetas, sesiones y párrafos con eventos muestran un <strong>puntito de color</strong>; al pasar el mouse aparece el nombre del evento. En el editor, el párrafo marcado lleva el mismo puntito al final, que no se exporta ni se compila.</p>
+<p><strong>En Cronos.</strong> Enciende <strong>✦ Eventos</strong> en el panel de Cronos y aparece un chip por cada evento. Cada evento activo se dibuja como una <strong>zona</strong> de su color que envuelve sus sesiones, con una <strong>línea punteada gruesa</strong> que las une en el orden del libro y su nombre arriba de la primera. Prende y apaga cada chip para ver un evento solo o varios a la vez y descubrir dónde se cruzan.</p>
+<blockquote>
+<p><strong>Ejemplo.</strong> &quot;La batalla&quot; ocurre en el capítulo 8, pero el capítulo 1 la recuerda y el 4 la anticipa. Asignas los tres y Cronos te muestra, de un vistazo, cómo ese tramo de la historia está repartido por el libro.</p>
+</blockquote>
+<p>Las tablas y los bloques de código no pueden llevar eventos de párrafo.</p>
+<h2 id="personajes-en-cronos">Personajes en Cronos</h2>
+<p>Enciende <strong>🙂 Personajes</strong> y aparece un chip por cada personaje, con su carita. Igual que con los eventos, cada personaje activo se dibuja como una zona que abarca las sesiones donde aparece.</p>
+<p>Un personaje aparece en una sesión de dos maneras:</p>
+<ol>
+<li><strong>Por su nombre:</strong> el texto dice su nombre o uno de sus sinónimos, como palabra completa y sin importar mayúsculas ni acentos (&quot;vril&quot; cuenta para Vril; &quot;Vrilandia&quot; no).</li>
+<li><strong>Asignado a mano:</strong> en los párrafos donde está pero no se lo nombra (&quot;Ella no lo reconoció&quot;), usa clic derecho → <strong>Personaje…</strong>. Ver <a href="#personajes">Personajes</a>.</li>
+</ol>
+<p>Al encender un personaje, el editor <strong>marca todas sus menciones</strong>, con nombre y sinónimos, para que las encuentres de inmediato.</p>
+<p>Si dos o tres personajes o eventos empiezan en el mismo capítulo, sus nombres se apilan uno arriba del otro para que se lean todos.</p>
+<h2 id="controles-de-cronos">Controles de Cronos</h2>
 <table>
 <thead>
 <tr>
@@ -2374,8 +2437,8 @@ cursor en Capítulo Dos             Explorador
 </thead>
 <tbody>
 <tr>
-<td>Abrir el grafo</td>
-<td>Explorador → pestaña <strong>GRAPH</strong></td>
+<td>Abrir Cronos</td>
+<td>Explorador → pestaña <strong>Cronos</strong>, o <code>cronos</code> en la Terminal</td>
 </tr>
 <tr>
 <td>Agregar keyword</td>
@@ -2390,6 +2453,10 @@ cursor en Capítulo Dos             Explorador
 <td>Clic en <strong>×</strong> del chip</td>
 </tr>
 <tr>
+<td>Ver eventos / personajes</td>
+<td>Botones <strong>✦ Eventos</strong> y <strong>🙂 Personajes</strong>, luego sus chips</td>
+</tr>
+<tr>
 <td>Abrir sesión</td>
 <td>Clic en el nodo</td>
 </tr>
@@ -2402,7 +2469,7 @@ cursor en Capítulo Dos             Explorador
 <td>Botón <strong>⊡</strong></td>
 </tr>
 <tr>
-<td>Cerrar grafo</td>
+<td>Cerrar Cronos</td>
 <td>Botón <strong>✕</strong> o Escape</td>
 </tr>
 </tbody>
@@ -3158,7 +3225,7 @@ Presionas Ctrl+O
 <p><strong>ver colecciones</strong> — abre el panel de colecciones de búsqueda guardadas.</p>
 </li>
 <li>
-<p><strong>ver grafo</strong> — abre la vista de grafo del proyecto.</p>
+<p><strong>cronos</strong> — abre Cronos, la vista del libro en el tiempo, con el editor a la vista (también funciona <code>ver grafo</code>).</p>
 </li>
 <li>
 <p><strong>importar</strong> — importa un archivo <code>.md</code>, <code>.docx</code> o <code>.txt</code> como nueva sesión.</p>
@@ -3348,7 +3415,7 @@ Presionas Ctrl+O
 </tr>
 <tr>
 <td><code>Ctrl+Q</code></td>
-<td>Modo Schrödinger — ver párrafos con texto cuántico</td>
+<td>Modo Schrödinger — ver párrafos en animación suspendida</td>
 </tr>
 <tr>
 <td><code>Ctrl+K</code></td>
@@ -3407,7 +3474,7 @@ nuevo La Mancha
 <h2 id="fase-2--dejar-que-el-azar-trabaje">Fase 2 — Dejar que el azar trabaje</h2>
 <p>Elige un párrafo que se sienta atascado. Clic derecho → Cut-up. Quédate con lo que te sorprendió. Deshaz lo que no funcionó. Usa el <strong>Modo Frase</strong> para ir más despacio.</p>
 <h2 id="fase-3--etiquetar-y-mapear">Fase 3 — Etiquetar y mapear</h2>
-<p>Etiqueta elementos recurrentes. Abre el Grafo, construye un mapa visual de conexiones.</p>
+<p>Etiqueta elementos recurrentes. Abre Cronos, construye un mapa visual de conexiones.</p>
 <h2 id="fase-4--buscar-y-coleccionar">Fase 4 — Buscar y coleccionar</h2>
 <p>Busca elementos para rastrear. Guarda las búsquedas más útiles como Colecciones. Usa las Versiones de Párrafo para comparar y restaurar.</p>
 <h2 id="fase-5--leer-el-manuscrito-completo">Fase 5 — Leer el manuscrito completo</h2>
@@ -3440,8 +3507,8 @@ nuevo La Mancha
 <td><a href="#5--busca-b%C3%BAsqueda-y-colecciones-">5</a></td>
 </tr>
 <tr>
-<td>★ Vista de mi libro en un gráfico</td>
-<td><a href="#15--vista-de-mi-libro-en-un-gr%C3%A1fico-">15</a></td>
+<td>★ Cronos: mi libro en el tiempo</td>
+<td><a href="#15--cronos-mi-libro-en-el-tiempo-">15</a></td>
 </tr>
 <tr>
 <td>★ Baraja y cut-up</td>
@@ -3651,19 +3718,34 @@ nuevo La Mancha
 <td>4</td>
 </tr>
 <tr>
-<td>Grafo de sesiones</td>
-<td>Explorador → pestaña GRAPH</td>
+<td>Cronos (vista en espiral)</td>
+<td>Explorador → pestaña Cronos, o <code>cronos</code> en la Terminal</td>
 <td>15</td>
 </tr>
 <tr>
-<td>Grafo — búsqueda</td>
-<td>Barra de búsqueda del grafo</td>
+<td>Cronos — búsqueda</td>
+<td>Barra de búsqueda de Cronos</td>
 <td>15</td>
 </tr>
 <tr>
-<td>Grafo — multi-selección</td>
+<td>Cronos — multi-selección</td>
 <td><code>Ctrl+clic</code> en nodos</td>
 <td>15</td>
+</tr>
+<tr>
+<td>Dividir sesión en el cursor</td>
+<td>Clic derecho en el editor → Dividir en el cursor, o <code>Ctrl+Shift+K</code></td>
+<td>3</td>
+</tr>
+<tr>
+<td>Eventos</td>
+<td>Clic derecho → Evento… (carpeta, sesión o párrafo)</td>
+<td>15</td>
+</tr>
+<tr>
+<td>Personaje — asignar a mano</td>
+<td>Clic derecho → Personaje… (carpeta, sesión o párrafo)</td>
+<td>4</td>
 </tr>
 <tr>
 <td>Hashtag — filtro en Explorador</td>

@@ -329,7 +329,7 @@
 <p><strong><a href="#part-iii--seeing-the-novel-from-above">PART III — Seeing the novel from above</a></strong></p>
 <ul>
 <li><a href="#14--hashtags-and-filters">14 — Hashtags and filters</a></li>
-<li><a href="#15--a-graph-view-of-my-book-">15 — A graph view of my book ★</a></li>
+<li><a href="#15--cronos-my-book-in-time-">15 — Cronos: my book in time ★</a></li>
 <li><a href="#16--extractive-summary-">16 — Extractive summary ★</a></li>
 </ul>
 <p><strong><a href="#part-iv--experiment">PART IV — Experiment</a></strong></p>
@@ -449,6 +449,7 @@ There are two more panels: the cards, on the right, to see the summaries of scen
 <p>Import a manuscript that can be in doc or markdown (md) format. Gombro takes its chapter order as the structure (the division by headings 1, 2, 3, and it always treats heading 1 as a chapter).</p>
 </li>
 </ol>
+<p>If you already have projects, every time you open Gombro you see the list to choose one. When you enter a project, you go back to the last session you were working on.</p>
 <h3 id="session">Session</h3>
 <p><img src="media/cap01-sesion-nueva.png" alt="Opening a new session — Ctrl+N or the plus sign in the top bar"></p>
 <p>The session is when we start writing, perhaps not knowing where it will end. Later it can become a chapter of the book.</p>
@@ -472,7 +473,7 @@ There are two more panels: the cards, on the right, to see the summaries of scen
 <li>Days, words, sentences, commas</li>
 <li>The project we are working on</li>
 <li>Sessions (the sessions tab)</li>
-<li>Graph</li>
+<li>Cronos</li>
 <li>Summary mode</li>
 </ol>
 <p>Editor navigation bar
@@ -507,7 +508,7 @@ There are two more panels: the cards, on the right, to see the summaries of scen
     │
     ├── hashtag
     ├── shuffle destination
-    └── graph node
+    └── Cronos node
 </code></pre>
 <p>Paragraphs leave a trail of versions that we can always recover.</p>
 <p>Paragraphs can have:</p>
@@ -520,7 +521,7 @@ There are two more panels: the cards, on the right, to see the summaries of scen
 <p><img src="media/cap01-baraja-destino.png" alt="Shuffle destination — mixing paragraphs to experiment"></p>
 </li>
 <li>
-<p>Graph node: when we make the chronological map of the novel, clicking a node takes us to a paragraph where the keyword appears (we will explain it properly later, but it is not hard, because we already handle this concept intuitively).</p>
+<p>Cronos node: when we make the chronological map of the novel, clicking a node takes us to a paragraph where the keyword appears (we will explain it properly later, but it is not hard, because we already handle this concept intuitively).</p>
 </li>
 </ol>
 <hr>
@@ -746,6 +747,21 @@ There are two more panels: the cards, on the right, to see the summaries of scen
 </li>
 <li>
 <p><strong>🌿 Fork from here</strong> — creates a narrative path that branches off from this paragraph. See <a href="#17--paths-narrative-labyrinths-">Chapter 17</a>.</p>
+</li>
+<li>
+<p><strong>Event…</strong> — assigns the paragraph (or the paragraphs in the selection) to an event of the story. See <a href="#events-stretches-of-the-story">Events</a>.</p>
+</li>
+<li>
+<p><strong>Character…</strong> — assigns a character to the paragraph by hand, useful when the character is present but not named. See <a href="#characters">Characters</a>.</p>
+</li>
+<li>
+<p><strong>Add as character</strong> — with a name selected in the text, adds it to the project's list of characters.</p>
+</li>
+<li>
+<p><strong>Split at cursor</strong> (<code>Ctrl+Shift+K</code>) — splits the session in two: everything after the cursor goes to a new session right below, in the same folder, named like the original plus &quot;-1&quot;, ready to rename.</p>
+</li>
+<li>
+<p><strong>New session from selection</strong> (<code>Alt+Shift+K</code>) — moves the selected paragraphs to a new session below the current one, named after their first words.</p>
 </li>
 </ul>
 <h2 id="paragraph-mode-and-sentence-mode">Paragraph mode and sentence mode</h2>
@@ -1057,7 +1073,7 @@ you write → period [.] → it locks → the next one opens
 <p><strong>Manuscript</strong> — the novel. It is the only thing that goes into the compile, Kerouac, the project summaries and the statistics.</p>
 </li>
 <li>
-<p><strong>Research</strong> — for everything that accompanies the writing but isn't the novel: character cards, world notes, quotes, sources. Its sessions <strong>show up in search and in the graph</strong> (if you search for a character's name, it brings you their card too), but they are <strong>not compiled</strong>. To keep something there, drag the session onto Research or use <strong>Move to folder: Research</strong>. Right-click on it → <strong>New session in Research</strong>.</p>
+<p><strong>Research</strong> — for everything that accompanies the writing but isn't the novel: character cards, world notes, quotes, sources. Its sessions <strong>show up in search and in Cronos</strong> (if you search for a character's name, it brings you their card too), but they are <strong>not compiled</strong>. To keep something there, drag the session onto Research or use <strong>Move to folder: Research</strong>. Right-click on it → <strong>New session in Research</strong>.</p>
 </li>
 <li>
 <p><strong>Trash</strong> — deleting a session or a folder <strong>doesn't destroy it: it moves it to the Trash</strong>. There it stays, visible, until you decide. Nothing is deleted on its own, not after 30 days, not ever.</p>
@@ -1187,6 +1203,15 @@ you write → period [.] → it locks → the next one opens
 </table>
 <p>You build it as you go: you add a character when it appears and add synonyms whenever you want. It saves itself. Each project has its own characters: those of one novel don't show up in another.</p>
 <p><strong>What it's for:</strong> the cards give priority to sentences where your characters appear, and among the keywords the characters go first, under their main name. If a scene says &quot;Kristóbal&quot; and &quot;the Admiral&quot;, the card shows <strong>Kolón</strong>. Multi-word synonyms are searched whole: &quot;the Admiral&quot; doesn't match &quot;admiralty&quot;.</p>
+<p><strong>Other ways to add characters:</strong></p>
+<ul>
+<li>In the editor, select a name → right-click → <strong>Add as character</strong>.</li>
+<li>Right-click a folder, session or paragraph → <strong>Character…</strong> → type the name at the bottom and press Enter.</li>
+</ul>
+<p><strong>Assigning a character by hand.</strong> Gombro recognizes a character wherever its name or a synonym appears. When the character is in a scene without being named (&quot;She opened the door&quot;), assign it yourself: right-click the paragraph, session or folder → <strong>Character…</strong> → tick ✓. In the editor, the assigned paragraph shows the character's face at its end.</p>
+<p><strong>Faces in the Explorer.</strong> Each character has a face (🙂, 😎, 🤓…). Folders and sessions show on the right the faces of the characters that appear in them, and each paragraph on the left; if there are more than three, you see &quot;+N&quot;. Hover to see their names. Both the name in the text and hand assignments count.</p>
+<p><strong>Deleting a character.</strong> In the Characters window, click the <strong>×</strong> to the left of the name and confirm. Its hand assignments are deleted too. Gombro won't create two characters with the same name in a project.</p>
+<p>Characters also show up in Cronos. See <a href="#characters-in-cronos">Characters in Cronos</a>.</p>
 <h2 id="the-card-on-hover">The card on hover</h2>
 <p>Leave the mouse for half a second over a session or a folder in the Explorer and its title appears with its card beside it, as in Scrivener. It also works over the results of a search, a collection or a #hashtag. It's the fastest way to remember what a scene is about without opening it.</p>
 <p><img src="media/cap05-hover.svg" alt="The card on hover"></p>
@@ -1243,6 +1268,12 @@ you write → period [.] → it locks → the next one opens
 </li>
 <li>
 <p><strong>Abarajar</strong> — randomly reorders the session's paragraphs, without mixing their text. See <a href="#18--shuffle-and-cut-up-">Chapter 18</a>.</p>
+</li>
+<li>
+<p><strong>Event…</strong> — assigns the session (or the selected ones) to an event of the story. See <a href="#events-stretches-of-the-story">Events</a>.</p>
+</li>
+<li>
+<p><strong>Character…</strong> — assigns a character to the session by hand. See <a href="#characters">Characters</a>.</p>
 </li>
 <li>
 <p><strong>Undo shuffle</strong> — returns the paragraphs to the order they had before shuffling.</p>
@@ -1832,7 +1863,7 @@ instructions
 <h2 id="11--schrödinger-mode-">11 — Schrödinger Mode ★</h2>
 <p><strong>In this chapter:</strong></p>
 <ul>
-<li><a href="#what-is-text-in-a-quantum-state">What is text in a quantum state?</a></li>
+<li><a href="#what-is-text-in-suspended-animation">What is text in suspended animation?</a></li>
 <li><a href="#how-to-strike-out-text">How to strike out text</a></li>
 <li><a href="#the--schr%C3%B6dinger-button">The ⚛ Schrödinger button</a></li>
 <li><a href="#the-schr%C3%B6dinger-list">The Schrödinger list</a></li>
@@ -1841,8 +1872,15 @@ instructions
 <li><a href="#reference-1">Reference</a></li>
 </ul>
 <p>In 1935 Erwin Schrödinger described a cat locked in a box: with the box unopened, the cat is simultaneously alive <em>and</em> dead. Only when observed does it collapse into one of the two states.</p>
-<p>Gombro's Schrödinger Mode applies that logic to text: there are fragments that are not yet one thing or the other. They are written, but not decided.</p>
-<h2 id="what-is-text-in-a-quantum-state">What is text in a quantum state?</h2>
+<p>Gombro's Schrödinger Mode applies that logic to text: there are fragments that are not yet one thing or the other. They are written, but not decided. We call that text in <strong>suspended animation</strong>: alive, but on hold, like the cat in the box, until you decide.</p>
+<blockquote>
+<p><em>«Todo anhela conocer un asombro<br>
+no un alfabeto nuevo, no<br>
+una simulante escritura».</em><br>
+(Everything longs to know a wonder, / not a new alphabet, not / a simulating writing.)</p>
+<p>— Arturo Carrera, <em>Animaciones suspendidas</em></p>
+</blockquote>
+<h2 id="what-is-text-in-suspended-animation">What is text in suspended animation?</h2>
 <p>In Gombro, a paragraph is in a Schrödinger state when it contains any of these elements:</p>
 <table>
 <thead>
@@ -1900,7 +1938,7 @@ instructions
 <p>The <strong>indicator</strong> updates automatically when you change project or save</p>
 </li>
 <li>
-<p><strong>Click</strong> to see the list of paragraphs in a quantum state</p>
+<p><strong>Click</strong> to see the list of paragraphs in suspended animation</p>
 </li>
 <li>
 <p>Click any paragraph in the result to go straight to it in the editor</p>
@@ -2190,23 +2228,25 @@ cursor in Chapter Two              Explorer
 </tbody>
 </table>
 <hr>
-<h2 id="15--a-graph-view-of-my-book-">15 — A graph view of my book ★</h2>
+<h2 id="15--cronos-my-book-in-time-">15 — Cronos: my book in time ★</h2>
 <p><strong>In this chapter:</strong></p>
 <ul>
-<li><a href="#how-to-read-the-graph">How to read the graph</a></li>
+<li><a href="#how-to-read-cronos">How to read Cronos</a></li>
 <li><a href="#filter-by-keywords">Filter by keywords</a></li>
 <li><a href="#colors-and-halves-several-keywords-at-once">Colors and halves: several keywords at once</a></li>
 <li><a href="#combine-keywords-and--or">Combine keywords: AND / OR</a></li>
 <li><a href="#paragraph-orbit">Paragraph orbit</a></li>
 <li><a href="#underlining-in-the-editor">Underlining in the Editor</a></li>
-<li><a href="#graph-controls">Graph controls</a></li>
+<li><a href="#events-stretches-of-the-story">Events: stretches of the story</a></li>
+<li><a href="#characters-in-cronos">Characters in Cronos</a></li>
+<li><a href="#cronos-controls">Cronos controls</a></li>
 </ul>
 <blockquote>
 <p><em>Your whole project at a glance. All the sessions as nodes — filter by keyword to see where each theme lives.</em></p>
 </blockquote>
-<p><img src="media/cap18-grafo.png" alt="Graph — the whole project (75 sessions) in a spiral, with the #kolón and #mercedes chips active"></p>
-<p>In the Explorer, click the <strong>GRAPH</strong> tab. Gombro automatically loads all the project's sessions as nodes arranged in a spiral. The size of each node reflects the number of paragraphs in that session.</p>
-<h2 id="how-to-read-the-graph">How to read the graph</h2>
+<p><img src="media/cap18-grafo.png" alt="Cronos — the whole project (75 sessions) in a spiral, with the #kolón and #mercedes chips active"></p>
+<p>In the Explorer, click the <strong>Cronos</strong> tab (or type <code>cronos</code> in the Terminal). Gombro loads all the project's sessions as nodes arranged in a spiral, in book order, and keeps the editor in view so you can go from a node to its text without changing screens. The size of each node reflects the number of paragraphs in that session.</p>
+<h2 id="how-to-read-cronos">How to read Cronos</h2>
 <p>Each node is a session: <strong>bigger = more paragraphs</strong>. The lines join the sessions in their order within the project. The top bar shows the total — for example <em>&quot;75 sessions · click to open · hover to see name&quot;</em>.</p>
 <ul>
 <li>
@@ -2217,7 +2257,7 @@ cursor in Chapter Two              Explorer
 </li>
 </ul>
 <h2 id="filter-by-keywords">Filter by keywords</h2>
-<p>The graph's search bar is for finding sessions by content:</p>
+<p>The Cronos search bar is for finding sessions by content:</p>
 <ol>
 <li>
 <p>Type a word in the bar → Enter or click <strong>+</strong></p>
@@ -2232,7 +2272,7 @@ cursor in Chapter Two              Explorer
 <p>The ones that don't match fade</p>
 </li>
 <li>
-<p>When you reopen the graph, the keywords activate automatically</p>
+<p>When you reopen Cronos, the keywords activate automatically</p>
 </li>
 </ol>
 <h2 id="colors-and-halves-several-keywords-at-once">Colors and halves: several keywords at once</h2>
@@ -2265,7 +2305,7 @@ cursor in Chapter Two              Explorer
    ● active chip (with color)      ○ deactivated chip (gray)
 </code></pre>
 <h2 id="paragraph-orbit">Paragraph orbit</h2>
-<p><img src="media/cap18-grafo-orbita.png" alt="Graph — a session expanded into its orbit of paragraphs (the ones that contain the keyword) next to the editor"></p>
+<p><img src="media/cap18-grafo-orbita.png" alt="Cronos — a session expanded into its orbit of paragraphs (the ones that contain the keyword) next to the editor"></p>
 <p>With keywords active, click a highlighted session to see which specific paragraphs contain the word:</p>
 <ul>
 <li>
@@ -2279,9 +2319,33 @@ cursor in Chapter Two              Explorer
 </li>
 </ul>
 <h2 id="underlining-in-the-editor">Underlining in the Editor</h2>
-<p>When you click a sphere or a paragraph in the graph, Gombro opens that session in the Editor and <strong>underlines all the active keywords</strong> within the text (not just one), so you can spot them right away.</p>
-<p><img src="media/cap18-grafo-editor.png" alt="Editor — when opened from the graph, the session opens at the point and the keywords are underlined in the text"></p>
-<h2 id="graph-controls">Graph controls</h2>
+<p>When you click a sphere or a paragraph in Cronos, Gombro opens that session in the Editor and <strong>underlines all the active keywords</strong> within the text (not just one), so you can spot them right away.</p>
+<p><img src="media/cap18-grafo-editor.png" alt="Editor — when opened from Cronos, the session opens at the point and the keywords are underlined in the text"></p>
+<h2 id="events-stretches-of-the-story">Events: stretches of the story</h2>
+<p>An <strong>event</strong> is a stretch of time in your story: &quot;The battle&quot;, &quot;The trip to the inn&quot;, &quot;The windmills&quot;. It doesn't have to follow the text's order: a chapter can remember a past battle or anticipate one that hasn't happened yet. That's why an event doesn't depend on where the text sits, but on what you assign to it.</p>
+<p><strong>How to assign an event.</strong> Right-click → <strong>Event…</strong> on:</p>
+<ul>
+<li>a <strong>folder</strong> in the Explorer (it covers all its sessions),</li>
+<li>one or more <strong>sessions</strong> (with multiple selection, all of them at once),</li>
+<li>one or more <strong>paragraphs</strong>, in the editor or in the Explorer's expanded outline.</li>
+</ul>
+<p>The events window opens: tick ✓ the ones that apply, or type a new one at the bottom and press Enter to create it and assign it at once. Each event has its own color and icon (●, ▲, ■…). With ✎ you rename it or change its color; with <strong>×</strong> you delete it from the whole project.</p>
+<p>In the Explorer, folders, sessions and paragraphs with events show a <strong>colored dot</strong>; hover over it to see the event's name. In the editor, the marked paragraph carries the same dot at its end, which is never exported or compiled.</p>
+<p><strong>In Cronos.</strong> Turn on <strong>✦ Events</strong> in the Cronos panel and a chip appears for each event. Each active event is drawn as a <strong>zone</strong> of its color around its sessions, with a <strong>thick dashed line</strong> joining them in book order and its name above the first one. Turn each chip on and off to see one event alone or several at once, and find where they cross.</p>
+<blockquote>
+<p><strong>Example.</strong> &quot;The battle&quot; happens in chapter 8, but chapter 1 remembers it and chapter 4 anticipates it. You assign all three and Cronos shows you, at a glance, how that stretch of the story is spread through the book.</p>
+</blockquote>
+<p>Tables and code blocks can't carry paragraph events.</p>
+<h2 id="characters-in-cronos">Characters in Cronos</h2>
+<p>Turn on <strong>🙂 Characters</strong> and a chip appears for each character, with its face. As with events, each active character is drawn as a zone around the sessions where it appears.</p>
+<p>A character appears in a session in two ways:</p>
+<ol>
+<li><strong>By name:</strong> the text says its name or one of its synonyms, as a whole word, ignoring case and accents (&quot;vril&quot; counts for Vril; &quot;Vrilandia&quot; doesn't).</li>
+<li><strong>Assigned by hand:</strong> for paragraphs where the character is present but not named (&quot;She didn't recognize him&quot;), use right-click → <strong>Character…</strong>. See <a href="#characters">Characters</a>.</li>
+</ol>
+<p>When you turn on a character, the editor <strong>marks all its mentions</strong>, name and synonyms, so you find them right away.</p>
+<p>If two or three characters or events start in the same chapter, their names stack one above the other so you can read them all.</p>
+<h2 id="cronos-controls">Cronos controls</h2>
 <table>
 <thead>
 <tr>
@@ -2291,8 +2355,8 @@ cursor in Chapter Two              Explorer
 </thead>
 <tbody>
 <tr>
-<td>Open the graph</td>
-<td>Explorer → <strong>GRAPH</strong> tab</td>
+<td>Open Cronos</td>
+<td>Explorer → <strong>Cronos</strong> tab, or <code>cronos</code> in the Terminal</td>
 </tr>
 <tr>
 <td>Add a keyword</td>
@@ -2307,6 +2371,10 @@ cursor in Chapter Two              Explorer
 <td>Click the <strong>×</strong> on the chip</td>
 </tr>
 <tr>
+<td>See events / characters</td>
+<td><strong>✦ Events</strong> and <strong>🙂 Characters</strong> buttons, then their chips</td>
+</tr>
+<tr>
 <td>Open a session</td>
 <td>Click the node</td>
 </tr>
@@ -2319,7 +2387,7 @@ cursor in Chapter Two              Explorer
 <td><strong>⊡</strong> button</td>
 </tr>
 <tr>
-<td>Close graph</td>
+<td>Close Cronos</td>
 <td><strong>✕</strong> button or Escape</td>
 </tr>
 </tbody>
@@ -2341,13 +2409,13 @@ cursor in Chapter Two              Explorer
 <p>Gombro's extractive summary doesn't invent text. It selects original sentences from the chapter — the ones that best represent the whole — and shows them in narrative order. It is a mirror, not a synthesis.</p>
 <p>It takes your sentences, exactly as you wrote them, and groups them.</p>
 <h2 id="project-view--the-book-at-a-glance">Project view — the book at a glance</h2>
-<p>Click the <strong>◈</strong> button in the Explorer (next to SESSIONS and GRAPH):</p>
+<p>Click the <strong>◈</strong> button in the Explorer (next to SESSIONS and CRONOS):</p>
 <pre><code>  EXPLORER — activating the summary view:
 
 ┌──────────────────────────────────────┐
   │  Kolon Novel                         │
   │  ──────────────────────────────────  │
-  │  SESSIONS     GRAPH     ◈            │  ← click ◈
+  │  SESSIONS     CRONOS    ◈            │  ← click ◈
   │  ──────────────────────────────────  │
   │  1. Contents                         │
   │  2. YEAR 3492: RETURN                │
@@ -3076,7 +3144,7 @@ You press Ctrl+O
 <p><strong>collections</strong> — opens the panel of saved search collections.</p>
 </li>
 <li>
-<p><strong>graph</strong> — opens the project's graph view.</p>
+<p><strong>cronos</strong> — opens Cronos, the view of the book in time, with the editor in view (<code>graph</code> also works).</p>
 </li>
 <li>
 <p><strong>import</strong> — imports a <code>.md</code>, <code>.docx</code> or <code>.txt</code> file as a new session.</p>
@@ -3266,7 +3334,7 @@ You press Ctrl+O
 </tr>
 <tr>
 <td><code>Ctrl+Q</code></td>
-<td>Schrödinger Mode — see paragraphs with quantum text</td>
+<td>Schrödinger Mode — see paragraphs in suspended animation</td>
 </tr>
 <tr>
 <td><code>Ctrl+K</code></td>
@@ -3325,7 +3393,7 @@ new La Mancha
 <h2 id="phase-2--let-chance-work">Phase 2 — Let chance work</h2>
 <p>Pick a paragraph that feels stuck. Right-click → Cut-up. Keep what surprised you. Undo what didn't work. Use <strong>Sentence Mode</strong> to go slower.</p>
 <h2 id="phase-3--tag-and-map">Phase 3 — Tag and map</h2>
-<p>Tag recurring elements. Open the Graph, build a visual map of connections.</p>
+<p>Tag recurring elements. Open Cronos, build a visual map of connections.</p>
 <h2 id="phase-4--search-and-collect">Phase 4 — Search and collect</h2>
 <p>Search for elements to track. Save the most useful searches as Collections. Use Paragraph Versions to compare and restore.</p>
 <h2 id="phase-5--read-the-whole-manuscript">Phase 5 — Read the whole manuscript</h2>
@@ -3358,8 +3426,8 @@ new La Mancha
 <td><a href="#5--search-search-and-collections-">5</a></td>
 </tr>
 <tr>
-<td>★ A graph view of my book</td>
-<td><a href="#15--a-graph-view-of-my-book-">15</a></td>
+<td>★ Cronos: my book in time</td>
+<td><a href="#15--cronos-my-book-in-time-">15</a></td>
 </tr>
 <tr>
 <td>★ Shuffle and cut-up</td>
@@ -3534,19 +3602,34 @@ new La Mancha
 <td>3</td>
 </tr>
 <tr>
-<td>Graph — multi-selection</td>
+<td>Cronos (spiral view)</td>
+<td>Explorer → Cronos tab, or <code>cronos</code> in the Terminal</td>
+<td>15</td>
+</tr>
+<tr>
+<td>Cronos — multi-selection</td>
 <td><code>Ctrl+click</code> on nodes</td>
 <td>15</td>
 </tr>
 <tr>
-<td>Graph — search</td>
-<td>The graph's search bar</td>
+<td>Cronos — search</td>
+<td>The Cronos search bar</td>
 <td>15</td>
 </tr>
 <tr>
-<td>Graph of sessions</td>
-<td>Explorer → GRAPH tab</td>
+<td>Character — assign by hand</td>
+<td>Right-click → Character… (folder, session or paragraph)</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Events</td>
+<td>Right-click → Event… (folder, session or paragraph)</td>
 <td>15</td>
+</tr>
+<tr>
+<td>Split session at cursor</td>
+<td>Right-click in the editor → Split at cursor, or <code>Ctrl+Shift+K</code></td>
+<td>3</td>
 </tr>
 <tr>
 <td>Hashtag — filter in Explorer</td>
