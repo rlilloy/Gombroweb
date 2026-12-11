@@ -316,7 +316,7 @@
 <li><a href="#5--search-and-collections-">5 — Search and collections ★</a></li>
 <li><a href="#6--import-and-export">6 — Import and export</a></li>
 <li><a href="#7--compile-">7 — Compile ★</a></li>
-<li><a href="#8--authorship-seal-and-backup">8 — Authorship seal and backup</a></li>
+<li><a href="#8--human-trail-and-backup">8 — Human Trail and backup</a></li>
 </ul>
 <p><strong><a href="#part-ii--revising">PART II — Revising</a></strong></p>
 <ul>
@@ -1105,7 +1105,7 @@ you write → period [.] → it locks → the next one opens
 </tr>
 </tbody>
 </table>
-<p>Before deleting anything permanently, Gombro makes an <strong>automatic backup</strong> of the database. Even if you regret it late, the text can be recovered with <strong>recover</strong> (see <a href="#8--authorship-seal-and-backup">Chapter 8</a>).</p>
+<p>Before deleting anything permanently, Gombro makes an <strong>automatic backup</strong> of the database. Even if you regret it late, the text can be recovered with <strong>recover</strong> (see <a href="#8--human-trail-and-backup">Chapter 8</a>).</p>
 <p>Research and Trash can't be renamed, moved or deleted: they are always there, at the foot of the Explorer.</p>
 <h2 id="undo-and-redo-the-↶-↷-arrows">Undo and redo: the ↶ ↷ arrows</h2>
 <p>The two little arrows next to the <strong>+</strong> undo and redo <strong>everything</strong>, in the order you did it: the text you typed in the editor and also the structure changes — deleting a paragraph from the Explorer, sending a session to the Trash, moving a folder, shuffling, reordering.</p>
@@ -1297,7 +1297,7 @@ you write → period [.] → it locks → the next one opens
 <p><strong>Project summary at 20%</strong> — generates an extractive summary of the whole project. See <a href="#16--extractive-summary-">Chapter 16</a>.</p>
 </li>
 <li>
-<p><strong>Authorship seal…</strong> — turns the seal on or off for this project and exports the report. See <a href="#authorship-seal">Authorship seal</a>.</p>
+<p><strong>Human Trail…</strong> — turns Human Trail on for this project (it cannot be paused) and exports the report. See <a href="#human-trail">Human Trail</a>.</p>
 </li>
 <li>
 <p><strong>Delete</strong> — deletes the project and all its sessions.</p>
@@ -1583,9 +1583,9 @@ with sentence mode:
 </ol>
 <p>Gombro will be able to save to <code>Documents</code> without restrictions.</p>
 <hr>
-<h2 id="8--authorship-seal-and-backup">8 — Authorship seal and backup</h2>
+<h2 id="8--human-trail-and-backup">8 — Human Trail and backup</h2>
 <ul>
-<li><a href="#authorship-seal">Authorship seal</a></li>
+<li><a href="#human-trail">Human Trail</a></li>
 <li><a href="#backup">Backup</a></li>
 <li><a href="#how-it-works">How it works</a></li>
 <li><a href="#where-they-are-saved">Where they are saved</a></li>
@@ -1594,10 +1594,10 @@ with sentence mode:
 <li><a href="#restore-a-backup">Restore a backup</a></li>
 <li><a href="#command-reference">Command reference</a></li>
 </ul>
-<h2 id="authorship-seal">Authorship seal</h2>
+<h2 id="human-trail">Human Trail</h2>
 <p>In recent years, several publishers have cancelled contracts, pulled novels from sale or stopped publishing their authors because they suspected the book had been written, wholly or partly, with artificial intelligence. In some cases the suspicion rested on automated detectors that did not even agree with each other. And when authors tried to defend themselves by showing their drafts, it was not enough: a draft, on its own, does not prove when it was written.</p>
-<p>The <strong>authorship seal</strong> solves that part. Gombro keeps a record of your novel over time, sealed by an independent authority, that nobody (not even you) can alter or fabricate afterwards. If anyone doubts you, you have something concrete to show: that your novel existed on each date and grew the way novels grow, day after day. It also helps against a plagiarism claim: it proves your text existed first.</p>
-<p>It is <strong>optional</strong>: Gombro seals nothing unless you ask it to.</p>
+<p><strong>Human Trail</strong>, Gombro's authorship seal, solves that part. It keeps a record of your novel over time, sealed by an independent authority, that nobody (not even you) can alter or fabricate afterwards. If anyone doubts you, you have something concrete to show: that your novel existed on each date and grew the way novels grow, day after day. It also helps against a plagiarism claim: it proves your text existed first.</p>
+<p>It is <strong>optional</strong>: Gombro seals nothing unless you ask it to. You decide once per project and, once on, it <strong>cannot be paused</strong>: that way nobody, not even you, can leave gaps in the record or choose when a snapshot is taken.</p>
 <h3 id="how-the-seal-works">How the seal works</h3>
 <ol>
 <li>
@@ -1614,27 +1614,69 @@ with sentence mode:
 </li>
 </ol>
 <h3 id="turn-it-on-when-creating-a-project">Turn it on when creating a project</h3>
-<p>When you create a project (with <strong>Ctrl+J</strong> or the <code>create project</code> command), Gombro asks: <strong>&quot;Seal the authorship of this project?&quot;</strong>. Choose <strong>Yes</strong> or <strong>No</strong> (<strong>No</strong> is selected by default). If you check <strong>Don't ask again</strong>, Gombro remembers your answer for the next projects.</p>
+<p>When you create a project (with <strong>Ctrl+J</strong> or the <code>create project</code> command), Gombro always asks, for every new project: <strong>&quot;Human Trail: seal the authorship of this project?&quot;</strong>. Choose <strong>Yes</strong> or <strong>No</strong> (<strong>No</strong> is selected by default). If you choose <strong>No</strong>, you can turn it on later from the Human Trail window.</p>
 <p><img src="media/cap08-sello-popup-en.png" alt="Question when creating a project"></p>
 <h3 id="turn-it-on-for-an-existing-project">Turn it on for an existing project</h3>
-<p>Right-click the project name → <strong>Authorship seal…</strong>, or type <code>authorship</code> in the Terminal. In the window:</p>
+<p>Right-click the project name → <strong>Human Trail…</strong>, or type <code>human trail</code> in the Terminal and choose <strong>status</strong>. In the window:</p>
 <ul>
-<li><strong>New projects</strong> — what Gombro does when you create a new project: <strong>Ask me</strong>, <strong>Always seal</strong> or <strong>Never seal</strong>.</li>
-<li><strong>This project</strong> — <strong>Yes</strong> or <strong>No</strong>, for this project only. When you turn it on, Gombro takes the first snapshot right away.</li>
+<li><strong>This project</strong> — if Human Trail is on, you will see <strong>&quot;On — the record runs on its own and cannot be paused&quot;</strong>. If it is not, you will see the <strong>Turn on Human Trail</strong> button: when you click it, Gombro takes the first snapshot right away. This decision cannot be undone.</li>
 <li>Below you see how many snapshots there are, how many are sealed and the date of the last seal.</li>
-<li><strong>Retry sealing</strong> appears only if there are pending or failed snapshots.</li>
+<li>While snapshots are pending, the window updates on its own. <strong>Retry sealing</strong> appears only if there are pending or failed snapshots.</li>
 </ul>
-<p><img src="media/cap08-sello-ventana-en.png" alt="Authorship seal window"></p>
-<p>A seal cannot go back in time: it proves the text existed <strong>from</strong> the moment it was sealed. That is why it is best to turn it on when you start the novel.</p>
+<p><img src="media/cap08-sello-ventana-en.png" alt="Human Trail window"></p>
+<p>A seal cannot go back in time: it proves the text existed <strong>from</strong> the moment it was sealed. If you turn it on for a novel already under way, the first snapshot includes everything written up to that day, dated that day. That is why it is best to turn it on when you start the novel.</p>
 <h3 id="the-report">The report</h3>
-<p>In the <strong>Authorship seal</strong> window, click <strong>Export report</strong>. Gombro creates a <code>.zip</code> file with:</p>
+<p>In the <strong>Human Trail</strong> window, click <strong>Export report</strong>. Gombro creates a <code>.zip</code> file with:</p>
 <ul>
-<li><code>report.html</code> — the report to read: what it certifies, a table with the date of each snapshot, the word count and the authority that sealed it, and the technical details at the end.</li>
+<li><code>report.html</code> — the report to read: what it certifies, a summary at the top (<strong>At a glance</strong>), a table with the date of each snapshot, the word count and the authority that sealed it, the section <strong>How it was written</strong>, and the technical details at the end.</li>
 <li><code>snapshots/</code> — each exact snapshot of the project.</li>
 <li><code>seals/</code> — the seal of each snapshot.</li>
 <li>The public certificates of the authorities and <code>VERIFY.txt</code>, with the commands to check each seal.</li>
 </ul>
 <p>Anyone (a publisher, a contest, a lawyer) can verify the report <strong>without Gombro</strong>, using the free OpenSSL tool and following <code>VERIFY.txt</code>. If the result is <strong>Verification: OK</strong>, the snapshot existed on that date and has not been modified. Do not open or save the files in <code>snapshots/</code> with an editor: a single different character makes the verification fail.</p>
+<h3 id="how-it-was-written-the-process">How it was written: the process</h3>
+<p>Besides the snapshots, Human Trail records <strong>how the text gets into</strong> your novel. Between one snapshot and the next it counts:</p>
+<ul>
+<li><strong>Typed</strong> — what you write with the keyboard.</li>
+<li><strong>Pasted from outside</strong> — what you paste from another program (with Ctrl+V, right-click → Paste, or by dragging).</li>
+<li><strong>Moved</strong> — what you cut or copy within your own novel and paste elsewhere. It is rewriting: it does not count as pasted from outside.</li>
+<li><strong>Deleted</strong> — what you remove.</li>
+<li><strong>Active time</strong> — the time you spent writing.</li>
+<li><strong>Real and simulated keys</strong> — whether each key came from a physical keyboard or was generated by a program (an AI agent or a program that types on its own).</li>
+</ul>
+<p>Only <strong>numbers</strong> are kept: never the keys you press nor the text you paste. Those numbers are sealed inside each snapshot, so they cannot be changed afterwards either.</p>
+<p>Detecting simulated keys depends on the system:</p>
+<table>
+<thead>
+<tr>
+<th>System</th>
+<th>Agent detection</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>✓ Windows</td>
+<td>On: it tells keys from a real keyboard apart from keys simulated by a program</td>
+</tr>
+<tr>
+<td>⊘ Mac and Linux</td>
+<td>Not available. The rest of the record works the same</td>
+</tr>
+</tbody>
+</table>
+<p>The <strong>Human Trail</strong> window and the report always show which of the two applies.</p>
+<p><img src="media/cap08-ht-agentes-en.png" alt="Human Trail window with agent detection"></p>
+<h3 id="the-report-summary">The report summary</h3>
+<p>The report starts with <strong>At a glance</strong>: the period of the record, how many snapshots there are and on how many days, the active writing time, where the text came from (typed, pasted from outside or moved, in a color bar), the share of simulated keys, a chart of how the novel grew, and all the marks together. Facts only: the report gives no verdict.</p>
+<p><img src="media/cap08-informe-resumen-en.png" alt="Report summary"></p>
+<h3 id="the-marks">The marks</h3>
+<ul>
+<li>⚠ <strong>Big paste</strong> — a paste of 300 words or more from another program.</li>
+<li>ℹ <strong>Simulated keys</strong> — keys appeared that did not come from a physical keyboard. If they are more than 10 % of the keys between two snapshots, the mark is ⚠.</li>
+<li>⚠ <strong>Speed</strong> — more than 2,500 typed words per hour of active writing.</li>
+<li>ℹ <strong>Text already there when turned on</strong> — what was already written when you turned Human Trail on (for example, in an imported project). How it was written is unknown.</li>
+</ul>
+<p>A mark is not an accusation. There are legitimate causes: pasting your own draft written in another program, or a quotation. Simulated keys are also produced by the Windows on-screen keyboard, accessibility software, text expanders or remote desktop. If you use any of them, write it down: if someone asks, you will be able to explain it.</p>
 <h3 id="what-it-proves-and-what-it-does-not">What it proves and what it does not</h3>
 <table>
 <thead>
@@ -1646,19 +1688,43 @@ with sentence mode:
 <tbody>
 <tr>
 <td>That your text existed on each sealed date</td>
-<td>Who wrote the text</td>
+<td>Who came up with the text</td>
 </tr>
 <tr>
 <td>That it has not changed since</td>
-<td>How it was written</td>
+<td>That no tool was used outside Gombro</td>
 </tr>
 <tr>
 <td>That the novel grew over time</td>
-<td>That no tool was used</td>
+<td></td>
+</tr>
+<tr>
+<td>How the text got in: typed, pasted or moved</td>
+<td></td>
+</tr>
+<tr>
+<td>On Windows, whether the keys came from a keyboard or from a program</td>
+<td></td>
 </tr>
 </tbody>
 </table>
-<p>A novel that grows snapshot by snapshot over months is solid evidence of your writing process, and it cannot be fabricated afterwards. But it is <strong>evidence</strong>, not absolute proof.</p>
+<p>A novel that grows snapshot by snapshot over months, with corrections and rewrites, is solid evidence of your writing process, and it cannot be fabricated afterwards. Nothing stops someone from copying someone else's text by hand, but doing it for months, with a believable process, is very costly, and the record shows it. It is <strong>evidence</strong>, not absolute proof.</p>
+<h3 id="deleting-the-record-red-button">Deleting the record (red button)</h3>
+<p>Human Trail cannot be paused, but the record is yours: if you decide you do not want it, you can <strong>delete it completely</strong>. It is a safety tool, not something for everyday use.</p>
+<ol>
+<li>Type <code>human trail</code> in the Terminal and choose <strong>delete</strong>.</li>
+<li>Gombro shows a warning.</li>
+<li>To confirm, type the exact project name and press <strong>Enter</strong>. If the name does not match, nothing is deleted.</li>
+</ol>
+<p>When you delete:</p>
+<ul>
+<li><strong>Every</strong> snapshot and seal of the project is erased. <strong>It cannot be undone.</strong></li>
+<li><strong>Your text is not touched.</strong></li>
+<li>Human Trail is turned off, as if you had never used it. If you turn it on again, it starts from zero: the first new snapshot carries that day's date and has no link to the old record.</li>
+<li>Your text never left your computer: the authorities only received fingerprints, which mean nothing without the text.</li>
+<li><strong>Earlier backups</strong> still keep a copy of the record. If you want it gone for good, delete those backups too.</li>
+</ul>
+<p>If you plan to use the record, export the report before deleting.</p>
 <p><strong>Important:</strong> deleting a project also deletes its snapshots and seals. Export the report before deleting.</p>
 <h2 id="backup">Backup</h2>
 <p>Gombro keeps everything in a single SQLite file: <code>gombro.db</code>. A backup is simply a copy of that file. Recovering is replacing it with an earlier copy.</p>
@@ -3522,8 +3588,8 @@ new La Mancha
 <td><a href="#folders">4</a></td>
 </tr>
 <tr>
-<td>★ Authorship seal</td>
-<td><a href="#8--authorship-seal-and-backup">8</a></td>
+<td>★ Human Trail (authorship seal)</td>
+<td><a href="#8--human-trail-and-backup">8</a></td>
 </tr>
 </tbody>
 </table>

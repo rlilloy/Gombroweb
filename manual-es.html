@@ -410,7 +410,7 @@
 <li><a href="#5--b%C3%BAsqueda-y-colecciones-">5 — Búsqueda y colecciones ★</a></li>
 <li><a href="#6--importar-y-exportar">6 — Importar y exportar</a></li>
 <li><a href="#7--compilar-">7 — Compilar ★</a></li>
-<li><a href="#8--sello-de-autor%C3%ADa-y-respaldo">8 — Sello de autoría y respaldo</a></li>
+<li><a href="#8--human-trail-y-respaldo">8 — Human Trail y respaldo</a></li>
 </ul>
 <p><strong><a href="#parte-ii--corregir">PARTE II — Corregir</a></strong></p>
 <ul>
@@ -1198,7 +1198,7 @@ escribes → punto [.] → se bloquea → se abre la siguiente
 </tr>
 </tbody>
 </table>
-<p>Antes de borrar algo definitivamente, Gombro hace un <strong>backup automático</strong> de la base de datos. Aunque te arrepientas tarde, el texto se puede recuperar desde <strong>recuperar</strong> (ver <a href="#8--sello-de-autor%C3%ADa-y-respaldo">Capítulo 8</a>).</p>
+<p>Antes de borrar algo definitivamente, Gombro hace un <strong>backup automático</strong> de la base de datos. Aunque te arrepientas tarde, el texto se puede recuperar desde <strong>recuperar</strong> (ver <a href="#8--human-trail-y-respaldo">Capítulo 8</a>).</p>
 <p>Investigación y Basura no se pueden renombrar, mover ni borrar: siempre están ahí, al pie del Explorador.</p>
 <h2 id="deshacer-y-rehacer-las-flechas-↶-↷">Deshacer y rehacer: las flechas ↶ ↷</h2>
 <p>Las dos flechitas al lado del <strong>+</strong> deshacen y rehacen <strong>todo</strong>, en el orden en que lo hiciste: el texto que escribiste en el editor y también los cambios de estructura — borrar un párrafo desde el Explorador, mandar una sesión a la Basura, mover una carpeta, barajar, reordenar.</p>
@@ -1390,7 +1390,7 @@ escribes → punto [.] → se bloquea → se abre la siguiente
 <p><strong>Resumen del proyecto al 20%</strong> — genera un resumen extractivo de todo el proyecto. Ver <a href="#16--resumen-extractivo-">Capítulo 16</a>.</p>
 </li>
 <li>
-<p><strong>Sello de autoría…</strong> — activa o desactiva el sello de este proyecto y exporta el informe. Ver <a href="#sello-de-autor%C3%ADa">Sello de autoría</a>.</p>
+<p><strong>Human Trail…</strong> — activa Human Trail en este proyecto (no se puede pausar) y exporta el informe. Ver <a href="#human-trail">Human Trail</a>.</p>
 </li>
 <li>
 <p><strong>Eliminar</strong> — borra el proyecto y todas sus sesiones.</p>
@@ -1673,9 +1673,9 @@ con modo frase:
 </ol>
 <p>Gombro podrá guardar en <code>Documentos</code> sin restricciones.</p>
 <hr>
-<h2 id="8--sello-de-autoría-y-respaldo">8 — Sello de autoría y respaldo</h2>
+<h2 id="8--human-trail-y-respaldo">8 — Human Trail y respaldo</h2>
 <ul>
-<li><a href="#sello-de-autor%C3%ADa">Sello de autoría</a></li>
+<li><a href="#human-trail">Human Trail</a></li>
 <li><a href="#respaldo">Respaldo</a></li>
 <li><a href="#c%C3%B3mo-funciona">Cómo funciona</a></li>
 <li><a href="#d%C3%B3nde-se-guardan">Dónde se guardan</a></li>
@@ -1684,10 +1684,10 @@ con modo frase:
 <li><a href="#restaurar-un-backup">Restaurar un backup</a></li>
 <li><a href="#referencia-de-comandos">Referencia de comandos</a></li>
 </ul>
-<h2 id="sello-de-autoría">Sello de autoría</h2>
+<h2 id="human-trail">Human Trail</h2>
 <p>En los últimos años, varias editoriales cancelaron contratos, retiraron novelas de la venta o dejaron de publicar a sus autores porque sospecharon que el libro había sido escrito, total o parcialmente, con inteligencia artificial. En algunos casos, la sospecha se basó en detectores automáticos que ni siquiera coincidían entre sí. Y cuando los autores quisieron defenderse mostrando sus borradores, no alcanzó: un borrador, por sí solo, no prueba cuándo se escribió.</p>
-<p>El <strong>sello de autoría</strong> resuelve esa parte. Gombro guarda un registro de tu novela a lo largo del tiempo, sellado por una autoridad independiente, que nadie (ni siquiera tú) puede alterar ni fabricar después. Si alguien duda, tienes algo concreto para mostrar: que tu novela existía en cada fecha y que fue creciendo como crecen las novelas, día tras día. También te sirve ante una acusación de plagio: prueba que tu texto existía antes.</p>
-<p>Es <strong>opcional</strong>: Gombro no sella nada si no se lo pides.</p>
+<p><strong>Human Trail</strong>, el sello de autoría de Gombro, resuelve esa parte. Guarda un registro de tu novela a lo largo del tiempo, sellado por una autoridad independiente, que nadie (ni siquiera tú) puede alterar ni fabricar después. Si alguien duda, tienes algo concreto para mostrar: que tu novela existía en cada fecha y que fue creciendo como crecen las novelas, día tras día. También te sirve ante una acusación de plagio: prueba que tu texto existía antes.</p>
+<p>Es <strong>opcional</strong>: Gombro no sella nada si no se lo pides. Lo decides una vez por proyecto y, una vez activado, <strong>no se puede pausar</strong>: así nadie, ni siquiera tú, puede dejar huecos en el registro ni elegir cuándo se toma una foto.</p>
 <h3 id="cómo-funciona-el-sello">Cómo funciona el sello</h3>
 <ol>
 <li>
@@ -1704,27 +1704,69 @@ con modo frase:
 </li>
 </ol>
 <h3 id="activarlo-al-crear-un-proyecto">Activarlo al crear un proyecto</h3>
-<p>Cuando creas un proyecto (con <strong>Ctrl+J</strong> o con el comando <code>crear proyecto</code>), Gombro pregunta: <strong>«¿Sellar la autoría de este proyecto?»</strong>. Elige <strong>Sí</strong> o <strong>No</strong> (la opción marcada por defecto es <strong>No</strong>). Si marcas <strong>No volver a preguntar</strong>, Gombro recuerda tu respuesta para los proyectos siguientes.</p>
+<p>Cuando creas un proyecto (con <strong>Ctrl+J</strong> o con el comando <code>crear proyecto</code>), Gombro pregunta siempre, en cada proyecto nuevo: <strong>«Human Trail: ¿sellar la autoría de este proyecto?»</strong>.     Elige <strong>Sí</strong> o <strong>No</strong> (la opción marcada por defecto es <strong>No</strong>). Si eliges <strong>No</strong>, puedes activarlo más tarde desde la ventana Human Trail.</p>
 <p><img src="media/cap08-sello-popup.png" alt="Pregunta al crear un proyecto"></p>
 <h3 id="activarlo-en-un-proyecto-que-ya-existe">Activarlo en un proyecto que ya existe</h3>
-<p>Haz clic derecho sobre el nombre del proyecto → <strong>Sello de autoría…</strong>, o escribe <code>sello</code> (o <code>autoría</code>) en la Terminal. En la ventana:</p>
+<p>Haz clic derecho sobre el nombre del proyecto → <strong>Human Trail…</strong>, o escribe <code>human trail</code> en la Terminal y elige <strong>estado</strong>. En la ventana:</p>
 <ul>
-<li><strong>Proyectos nuevos</strong> — qué hace Gombro cuando creas un proyecto nuevo: <strong>Preguntarme</strong>, <strong>Sellar siempre</strong> o <strong>No sellar nunca</strong>.</li>
-<li><strong>Este proyecto</strong> — <strong>Sí</strong> o <strong>No</strong>, solo para este proyecto. Al activarlo, Gombro toma de inmediato la primera foto.</li>
+<li><strong>Este proyecto</strong> — si Human Trail está activo, verás <strong>«Activo — el registro sigue solo y no se puede pausar»</strong>. Si no lo está, verás el botón <strong>Activar Human Trail</strong>: al pulsarlo, Gombro toma de inmediato la primera foto. Esta decisión no tiene vuelta atrás.</li>
 <li>Debajo verás cuántas fotos hay, cuántas están selladas y la fecha del último sello.</li>
-<li><strong>Reintentar sellado</strong> aparece solo si hay fotos pendientes o fallidas.</li>
+<li>Mientras haya fotos pendientes, la ventana se actualiza sola. <strong>Reintentar sellado</strong> aparece solo si hay fotos pendientes o fallidas.</li>
 </ul>
-<p><img src="media/cap08-sello-ventana.png" alt="Ventana Sello de autoría"></p>
-<p>Un sello no puede ir hacia atrás: prueba que el texto existía <strong>desde</strong> el momento en que se selló. Por eso conviene activarlo al empezar la novela.</p>
+<p><img src="media/cap08-sello-ventana.png" alt="Ventana Human Trail"></p>
+<p>Un sello no puede ir hacia atrás: prueba que el texto existía <strong>desde</strong> el momento en que se selló. Si lo activas en una novela ya empezada, la primera foto incluye todo lo escrito hasta ese día, con la fecha de ese día. Por eso conviene activarlo al empezar la novela.</p>
 <h3 id="el-informe">El informe</h3>
-<p>En la ventana <strong>Sello de autoría</strong>, haz clic en <strong>Exportar informe</strong>. Gombro genera un archivo <code>.zip</code> con:</p>
+<p>En la ventana <strong>Human Trail</strong>, haz clic en <strong>Exportar informe</strong>. Gombro genera un archivo <code>.zip</code> con:</p>
 <ul>
-<li><code>informe.html</code> — el informe para leer: qué certifica, una tabla con la fecha de cada foto, la cantidad de palabras y la autoridad que la selló, y al final los detalles técnicos.</li>
+<li><code>informe.html</code> — el informe para leer: qué certifica, un resumen al principio (<strong>En resumen</strong>), una tabla con la fecha de cada foto, la cantidad de palabras y la autoridad que la selló, la sección <strong>Cómo se escribió</strong> y al final los detalles técnicos.</li>
 <li><code>fotos/</code> — cada foto exacta del proyecto.</li>
 <li><code>sellos/</code> — el sello de cada foto.</li>
 <li>Los certificados públicos de las autoridades y <code>VERIFICAR.txt</code>, con los comandos para comprobar cada sello.</li>
 </ul>
 <p>Cualquier persona (una editorial, un concurso, un abogado) puede verificar el informe <strong>sin Gombro</strong>, con el programa gratuito OpenSSL, siguiendo <code>VERIFICAR.txt</code>. Si el resultado es <strong>Verification: OK</strong>, la foto existía en esa fecha y no fue modificada. No abras ni guardes los archivos de <code>fotos/</code> con un editor: un solo carácter distinto hace fallar la verificación.</p>
+<h3 id="cómo-se-escribió-el-proceso">Cómo se escribió: el proceso</h3>
+<p>Además de las fotos, Human Trail registra <strong>cómo entra el texto</strong> en tu novela. Entre una foto y la siguiente cuenta:</p>
+<ul>
+<li><strong>Tecleado</strong> — lo que escribes con el teclado.</li>
+<li><strong>Pegado de afuera</strong> — lo que pegas desde otro programa (con Ctrl+V, con clic derecho → Pegar o arrastrando).</li>
+<li><strong>Movido</strong> — lo que cortas o copias dentro de tu propia novela y pegas en otro lugar. Es reescritura: no cuenta como pegado de afuera.</li>
+<li><strong>Borrado</strong> — lo que eliminas.</li>
+<li><strong>Tiempo activo</strong> — el tiempo que pasaste escribiendo.</li>
+<li><strong>Teclas reales y simuladas</strong> — si cada tecla vino de un teclado físico o la generó un programa (un agente de IA o un programa que teclea solo).</li>
+</ul>
+<p>Solo se guardan <strong>números</strong>: nunca las teclas que pulsas ni el texto que pegas. Esos números van sellados dentro de cada foto, así que tampoco se pueden cambiar después.</p>
+<p>La detección de teclas simuladas depende del sistema:</p>
+<table>
+<thead>
+<tr>
+<th>Sistema</th>
+<th>Detección de agentes</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>✓ Windows</td>
+<td>Activa: distingue las teclas de un teclado real de las simuladas por un programa</td>
+</tr>
+<tr>
+<td>⊘ Mac y Linux</td>
+<td>No disponible. El resto del registro funciona igual</td>
+</tr>
+</tbody>
+</table>
+<p>La ventana <strong>Human Trail</strong> y el informe muestran siempre cuál de los dos casos se aplica.</p>
+<p><img src="media/cap08-ht-agentes.png" alt="Ventana Human Trail con la detección de agentes"></p>
+<h3 id="el-resumen-del-informe">El resumen del informe</h3>
+<p>El informe empieza con <strong>En resumen</strong>: el período del registro, cuántas fotos hay y en cuántos días, el tiempo de escritura activa, de dónde salió el texto (tecleado, pegado de afuera o movido, en una barra de colores), el porcentaje de teclas simuladas, un gráfico de cómo creció la novela y todas las marcas juntas. Son solo hechos: el informe no da un veredicto.</p>
+<p><img src="media/cap08-informe-resumen.png" alt="Resumen del informe"></p>
+<h3 id="las-marcas">Las marcas</h3>
+<ul>
+<li>⚠ <strong>Pegado grande</strong> — un pegado de 300 palabras o más desde otro programa.</li>
+<li>ℹ <strong>Teclas simuladas</strong> — aparecieron teclas que no vinieron de un teclado físico. Si son más del 10 % de las teclas entre dos fotos, la marca es ⚠.</li>
+<li>⚠ <strong>Velocidad</strong> — más de 2.500 palabras tecleadas por hora de escritura activa.</li>
+<li>ℹ <strong>Texto existente al activar</strong> — lo que ya estaba escrito cuando activaste Human Trail (por ejemplo, en un proyecto importado). No se sabe cómo se escribió.</li>
+</ul>
+<p>Una marca no es una acusación. Hay causas legítimas: pegar un borrador tuyo escrito en otro programa, o una cita. Las teclas simuladas también las generan el teclado en pantalla de Windows, los programas de accesibilidad, los expansores de texto o el escritorio remoto. Si usas alguno, anótalo: si alguien te pregunta, podrás explicarlo.</p>
 <h3 id="qué-demuestra-y-qué-no">Qué demuestra y qué no</h3>
 <table>
 <thead>
@@ -1736,19 +1778,43 @@ con modo frase:
 <tbody>
 <tr>
 <td>Que tu texto existía en cada fecha sellada</td>
-<td>Quién escribió el texto</td>
+<td>Quién pensó el texto</td>
 </tr>
 <tr>
 <td>Que no se modificó desde entonces</td>
-<td>Cómo se escribió</td>
+<td>Que no se usó ninguna herramienta fuera de Gombro</td>
 </tr>
 <tr>
 <td>Que la novela fue creciendo con el tiempo</td>
-<td>Que no se usó ninguna herramienta</td>
+<td></td>
+</tr>
+<tr>
+<td>Cómo entró el texto: tecleado, pegado o movido</td>
+<td></td>
+</tr>
+<tr>
+<td>En Windows, si las teclas vinieron de un teclado o de un programa</td>
+<td></td>
 </tr>
 </tbody>
 </table>
-<p>Una novela que crece foto a foto durante meses es una evidencia sólida de tu proceso de escritura, y no se puede fabricar después. Pero es <strong>evidencia</strong>, no una prueba absoluta.</p>
+<p>Una novela que crece foto a foto durante meses, con correcciones y reescrituras, es una evidencia sólida de tu proceso de escritura, y no se puede fabricar después. Nada impide que alguien copie a mano un texto ajeno, pero hacerlo durante meses, con un proceso creíble, es muy costoso, y el registro lo muestra. Es <strong>evidencia</strong>, no una prueba absoluta.</p>
+<h3 id="borrar-el-registro-botón-rojo">Borrar el registro (botón rojo)</h3>
+<p>Human Trail no se puede pausar, pero el registro es tuyo: si decides que no lo quieres, puedes <strong>borrarlo por completo</strong>. Es una herramienta de seguridad, no de uso diario.</p>
+<ol>
+<li>Escribe <code>human trail</code> en la Terminal y elige <strong>borrar</strong>.</li>
+<li>Gombro muestra una advertencia.</li>
+<li>Para confirmar, escribe el nombre exacto del proyecto y pulsa <strong>Enter</strong>. Si el nombre no coincide, no se borra nada.</li>
+</ol>
+<p>Al borrar:</p>
+<ul>
+<li>Se borran <strong>todas</strong> las fotos y sellos del proyecto. <strong>No se puede deshacer.</strong></li>
+<li><strong>Tu texto no se toca.</strong></li>
+<li>Human Trail queda desactivado, como si nunca lo hubieras usado. Si lo vuelves a activar, empieza de cero: la primera foto nueva lleva la fecha de ese día y no tiene ningún vínculo con el registro anterior.</li>
+<li>Tu texto nunca estuvo fuera de tu computadora: las autoridades solo recibieron huellas, que sin el texto no dicen nada.</li>
+<li><strong>Los backups anteriores</strong> conservan una copia del registro. Si quieres que desaparezca del todo, borra también esos backups.</li>
+</ul>
+<p>Si piensas usar el registro, exporta el informe antes de borrar.</p>
 <p><strong>Importante:</strong> si borras un proyecto, se borran también sus fotos y sellos. Exporta el informe antes de borrar.</p>
 <h2 id="respaldo">Respaldo</h2>
 <p>Gombro guarda todo en un único archivo SQLite: <code>gombro.db</code>. Un respaldo es simplemente una copia de ese archivo. Recuperar es reemplazarlo por una copia anterior.</p>
@@ -3604,8 +3670,8 @@ nuevo La Mancha
 <td><a href="#carpetas">4</a></td>
 </tr>
 <tr>
-<td>★ Sello de autoría</td>
-<td><a href="#8--sello-de-autor%C3%ADa-y-respaldo">8</a></td>
+<td>★ Human Trail (sello de autoría)</td>
+<td><a href="#8--human-trail-y-respaldo">8</a></td>
 </tr>
 </tbody>
 </table>
