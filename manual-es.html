@@ -1034,7 +1034,7 @@ escribes → punto [.] → se bloquea → se abre la siguiente
 <p><img src="media/cap05-explorador.png" alt=""></p>
 <p><em>Figura 4.0 — El Explorador: barra superior (a–e) y lista de sesiones.</em></p>
 <p>El Explorador es el panel izquierdo — tu lista de proyectos y sesiones. La barra superior tiene cinco controles:</p>
-<p>a) <strong>≡</strong> — menú de opciones del Explorador: ocultar Schrödinger, senderos, colecciones y activar Modo Kerouac. b) <strong>↑</strong> — importar un archivo externo (<code>.md</code>, <code>.docx</code>, <code>.txt</code>) como nueva sesión. c) <strong>📖</strong> — acceso directo al Diario. Ver <a href="#19--el-diario">Capítulo 19</a>. d) <strong>+</strong> — crear una nueva sesión al final de la lista. <strong>↶ ↷</strong> — deshacer y rehacer, al lado del +. Ver <a href="#deshacer-y-rehacer-las-flechas--">Deshacer y rehacer</a>. e) <strong>Estadísticas</strong> — días de escritura y total de palabras del proyecto activo. Ver <a href="#23--plan-de-escritura-por-horas">Capítulo 23</a>.</p>
+<p>a) <strong>≡</strong> — menú de opciones del Explorador: ocultar Schrödinger, senderos, colecciones y activar Modo Kerouac. b) <strong>↑</strong> — importar un archivo externo (<code>.md</code>, <code>.docx</code>, <code>.txt</code>) en una carpeta nueva al final del proyecto. c) <strong>📖</strong> — acceso directo al Diario. Ver <a href="#19--el-diario">Capítulo 19</a>. d) <strong>+</strong> — crear una nueva sesión al final de la lista. <strong>↶ ↷</strong> — deshacer y rehacer, al lado del +. Ver <a href="#deshacer-y-rehacer-las-flechas--">Deshacer y rehacer</a>. e) <strong>Estadísticas</strong> — días de escritura y total de palabras del proyecto activo. Ver <a href="#23--plan-de-escritura-por-horas">Capítulo 23</a>.</p>
 <h2 id="acordeón-de-sesiones">Acordeón de sesiones</h2>
 <p>Cada sesión en el Explorador puede desplegarse con su flechita <strong>▶</strong> para mostrar sus párrafos como una tabla de contenidos. El comportamiento es de <strong>acordeón</strong> — solo una sesión puede estar desplegada a la vez. Como en Scrivener, un clic en el nombre <strong>selecciona</strong>; desplegar es cosa de la flechita.</p>
 <table>
@@ -1390,7 +1390,7 @@ escribes → punto [.] → se bloquea → se abre la siguiente
 <p><strong>Resumen del proyecto al 20%</strong> — genera un resumen extractivo de todo el proyecto. Ver <a href="#16--resumen-extractivo-">Capítulo 16</a>.</p>
 </li>
 <li>
-<p><strong>Human Trail…</strong> — activa Human Trail en este proyecto (no se puede pausar) y exporta el informe. Ver <a href="#human-trail">Human Trail</a>.</p>
+<p><strong>Human Trail…</strong> — activa Human Trail en este proyecto (no se puede pausar) y exporta el informe o el paquete para peritaje. Ver <a href="#human-trail">Human Trail</a>.</p>
 </li>
 <li>
 <p><strong>Eliminar</strong> — borra el proyecto y todas sus sesiones.</p>
@@ -1505,7 +1505,9 @@ con modo frase:
 <li><a href="#exportar-md-y-doc">Exportar md y doc</a></li>
 </ul>
 <h2 id="importar-documentos-md-y-doc">Importar documentos md y doc</h2>
-<p>Haz clic en <code>[↑]</code> en el encabezado del Explorador. Acepta <code>.txt</code>, <code>.md</code>, <code>.docx</code>. Cada párrafo/sección se convierte en una sesión en un nuevo proyecto.</p>
+<p>Abre el proyecto donde quieres el texto y haz clic en <code>[↑]</code> en el encabezado del Explorador, o escribe <code>importar</code> en la Terminal. Acepta <code>.txt</code>, <code>.md</code> y <code>.docx</code>.</p>
+<p>El archivo se agrega <strong>al final del proyecto abierto</strong>, dentro de una <strong>carpeta con el nombre del documento</strong>. Cada título o escena del archivo se convierte en una sesión; si el archivo tiene capítulos, el nombre del capítulo va delante del nombre de la sesión: <code>Capítulo 1 — Escena</code>. Lo que ya tenías en el proyecto no cambia.</p>
+<p>Para empezar un proyecto a partir de un documento, crea primero el proyecto y después importa el archivo. Si no hay ningún proyecto abierto, o si estás en el Diario, Gombro te avisa y no importa nada.</p>
 <h2 id="exportar-md-y-doc">Exportar md y doc</h2>
 <pre><code>compilar
 </code></pre>
@@ -1715,15 +1717,47 @@ con modo frase:
 </ul>
 <p><img src="media/cap08-sello-ventana.png" alt="Ventana Human Trail"></p>
 <p>Un sello no puede ir hacia atrás: prueba que el texto existía <strong>desde</strong> el momento en que se selló. Si lo activas en una novela ya empezada, la primera foto incluye todo lo escrito hasta ese día, con la fecha de ese día. Por eso conviene activarlo al empezar la novela.</p>
-<h3 id="el-informe">El informe</h3>
-<p>En la ventana <strong>Human Trail</strong>, haz clic en <strong>Exportar informe</strong>. Gombro genera un archivo <code>.zip</code> con:</p>
+<h3 id="el-informe-y-el-paquete-para-peritaje">El informe y el paquete para peritaje</h3>
+<p>La ventana <strong>Human Trail</strong> tiene dos botones para exportar:</p>
+<table>
+<thead>
+<tr>
+<th>Botón</th>
+<th>Qué guarda</th>
+<th>¿Incluye tu texto?</th>
+<th>Para quién</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Exportar informe</strong></td>
+<td>Un archivo <code>.html</code> que se abre en cualquier navegador</td>
+<td>No</td>
+<td>Una editorial, un concurso</td>
+</tr>
+<tr>
+<td><strong>Paquete para peritaje…</strong></td>
+<td>Un archivo <code>.zip</code> con el informe y todas las pruebas</td>
+<td><strong>Sí: la novela completa y todas sus versiones</strong></td>
+<td>Un perito, si alguien pone en duda tu autoría</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Un ejemplo.</strong> Ana presenta su novela a un concurso y envía también el informe. El jurado ve cuándo y cómo se escribió. Meses después, otra persona dice que la novela es suya, y el concurso nombra a un perito. Entonces Ana le entrega a ese perito, y solo a él, el paquete para peritaje.</p>
+<h4 id="el-informe">El informe</h4>
+<p>Contiene fechas, cantidades y huellas, nunca el texto de la novela. Es lo primero que conviene enviar. Por sí solo no permite comprobar los sellos: para eso hace falta el paquete.</p>
+<p>También puedes obtenerlo al compilar el proyecto: marca <strong>Incluir informe de Human Trail</strong>. Gombro sella el archivo compilado y guarda el informe junto a él, con el mismo nombre terminado en <code>— Human Trail.html</code>. Necesitas conexión a internet.</p>
+<h4 id="el-paquete-para-peritaje">El paquete para peritaje</h4>
+<p>Antes de guardarlo, Gombro te avisa de lo que contiene y te pide que confirmes con <strong>Guardar paquete</strong>. <strong>Entrégalo solo a alguien de confianza:</strong> incluye tu novela completa y todas sus versiones, incluso lo que borraste.</p>
+<p><img src="media/cap08-paquete-aviso.png" alt="Aviso antes de guardar el paquete para peritaje"></p>
+<p>Dentro del <code>.zip</code> hay:</p>
 <ul>
 <li><code>informe.html</code> — el informe para leer: qué certifica, un resumen al principio (<strong>En resumen</strong>), una tabla con la fecha de cada foto, la cantidad de palabras y la autoridad que la selló, la sección <strong>Cómo se escribió</strong> y al final los detalles técnicos.</li>
 <li><code>fotos/</code> — cada foto exacta del proyecto.</li>
 <li><code>sellos/</code> — el sello de cada foto.</li>
 <li>Los certificados públicos de las autoridades y <code>VERIFICAR.txt</code>, con los comandos para comprobar cada sello.</li>
 </ul>
-<p>Cualquier persona (una editorial, un concurso, un abogado) puede verificar el informe <strong>sin Gombro</strong>, con el programa gratuito OpenSSL, siguiendo <code>VERIFICAR.txt</code>. Si el resultado es <strong>Verification: OK</strong>, la foto existía en esa fecha y no fue modificada. No abras ni guardes los archivos de <code>fotos/</code> con un editor: un solo carácter distinto hace fallar la verificación.</p>
+<p>Quien reciba el paquete puede verificar los sellos <strong>sin Gombro</strong>, con el programa gratuito OpenSSL, siguiendo <code>VERIFICAR.txt</code>. Si el resultado es <strong>Verification: OK</strong>, la foto existía en esa fecha y no fue modificada. No abras ni guardes los archivos de <code>fotos/</code> con un editor: un solo carácter distinto hace fallar la verificación.</p>
 <h3 id="cómo-se-escribió-el-proceso">Cómo se escribió: el proceso</h3>
 <p>Además de las fotos, Human Trail registra <strong>cómo entra el texto</strong> en tu novela. Entre una foto y la siguiente cuenta:</p>
 <ul>
@@ -1734,7 +1768,21 @@ con modo frase:
 <li><strong>Tiempo activo</strong> — el tiempo que pasaste escribiendo.</li>
 <li><strong>Teclas reales y simuladas</strong> — si cada tecla vino de un teclado físico o la generó un programa (un agente de IA o un programa que teclea solo).</li>
 </ul>
-<p>Solo se guardan <strong>números</strong>: nunca las teclas que pulsas ni el texto que pegas. Esos números van sellados dentro de cada foto, así que tampoco se pueden cambiar después.</p>
+<p>Se guardan cantidades y el origen de lo pegado: nunca las teclas que pulsas ni una copia de lo que pegas. Esos datos van sellados dentro de cada foto, así que tampoco se pueden cambiar después.</p>
+<h4 id="de-dónde-viene-lo-que-pegas">De dónde viene lo que pegas</h4>
+<p>En Windows, Human Trail también registra <strong>de qué programa o sitio</strong> viene cada pegado de afuera: por ejemplo, «Microsoft Word» o «Google Chrome, chatgpt.com». En el informe verás el total de palabras de cada origen y, en los pegados grandes, la fecha y el origen de cada uno. El informe nombra el origen, pero no lo califica.</p>
+<p><img src="media/cap08-informe-origen.png" alt="Origen de los pegados en el informe"></p>
+<ul>
+<li>Gombro lo averigua solo en el momento de pegar. No vigila lo que copias en otros programas.</li>
+<li>De una página web se guarda solo el nombre del sitio, nunca la dirección completa.</li>
+<li>Se ve solo el <strong>último</strong> paso: si copias de una página a Word y de Word a Gombro, el origen es Word.</li>
+<li>Si arrastras el texto con el mouse, o si Windows no lo informa, figura como <strong>origen desconocido</strong>.</li>
+<li>Lo que pegaste antes de la versión 1.12 no tiene origen registrado. En Mac y Linux todavía no está disponible.</li>
+</ul>
+<p><strong>Ten en cuenta:</strong> ese origen aparece en el informe y no se puede quitar. El registro queda en tu computadora: solo tú decides si exportas el informe y a quién se lo entregas.</p>
+<h4 id="si-importaste-un-archivo">Si importaste un archivo</h4>
+<p>Cuando importas un archivo (<code>.docx</code>, <code>.md</code> o <code>.txt</code>), Gombro calcula su huella. Si Human Trail está activo, la sella enseguida con una foto nueva; si no, la sella cuando lo actives. El informe dice el nombre del archivo, la fecha, la cantidad de palabras y que <strong>lo anterior no está registrado</strong>.</p>
+<p><strong>Conserva el archivo original sin volver a guardarlo.</strong> Si alguna vez hay un peritaje, puedes entregarlo: el perito comprobará con la huella que es el mismo archivo. Si lo guardas de nuevo, aunque no cambies nada, la huella puede dejar de coincidir.</p>
 <p>La detección de teclas simuladas depende del sistema:</p>
 <table>
 <thead>
@@ -1755,7 +1803,6 @@ con modo frase:
 </tbody>
 </table>
 <p>La ventana <strong>Human Trail</strong> y el informe muestran siempre cuál de los dos casos se aplica.</p>
-<p><img src="media/cap08-ht-agentes.png" alt="Ventana Human Trail con la detección de agentes"></p>
 <h3 id="el-resumen-del-informe">El resumen del informe</h3>
 <p>El informe empieza con <strong>En resumen</strong>: el período del registro, cuántas fotos hay y en cuántos días, el tiempo de escritura activa, de dónde salió el texto (tecleado, pegado de afuera o movido, en una barra de colores), el porcentaje de teclas simuladas, un gráfico de cómo creció la novela y todas las marcas juntas. Son solo hechos: el informe no da un veredicto.</p>
 <p><img src="media/cap08-informe-resumen.png" alt="Resumen del informe"></p>
@@ -1763,6 +1810,7 @@ con modo frase:
 <ul>
 <li>⚠ <strong>Pegado grande</strong> — un pegado de 300 palabras o más desde otro programa.</li>
 <li>ℹ <strong>Teclas simuladas</strong> — aparecieron teclas que no vinieron de un teclado físico. Si son más del 10 % de las teclas entre dos fotos, la marca es ⚠.</li>
+<li>⚠ <strong>Importado</strong> — un archivo de 300 palabras o más importado con Human Trail activo. Con menos palabras, la marca es ℹ.</li>
 <li>⚠ <strong>Velocidad</strong> — más de 2.500 palabras tecleadas por hora de escritura activa.</li>
 <li>ℹ <strong>Texto existente al activar</strong> — lo que ya estaba escrito cuando activaste Human Trail (por ejemplo, en un proyecto importado). No se sabe cómo se escribió.</li>
 </ul>
@@ -1814,8 +1862,8 @@ con modo frase:
 <li>Tu texto nunca estuvo fuera de tu computadora: las autoridades solo recibieron huellas, que sin el texto no dicen nada.</li>
 <li><strong>Los backups anteriores</strong> conservan una copia del registro. Si quieres que desaparezca del todo, borra también esos backups.</li>
 </ul>
-<p>Si piensas usar el registro, exporta el informe antes de borrar.</p>
-<p><strong>Importante:</strong> si borras un proyecto, se borran también sus fotos y sellos. Exporta el informe antes de borrar.</p>
+<p>Si piensas usar el registro, exporta el <strong>paquete para peritaje</strong> antes de borrar. El informe solo no alcanza: sin el paquete, nadie podrá comprobar los sellos.</p>
+<p><strong>Importante:</strong> si borras un proyecto, se borran también sus fotos y sellos. Exporta el paquete para peritaje antes de borrar.</p>
 <h2 id="respaldo">Respaldo</h2>
 <p>Gombro guarda todo en un único archivo SQLite: <code>gombro.db</code>. Un respaldo es simplemente una copia de ese archivo. Recuperar es reemplazarlo por una copia anterior.</p>
 <h2 id="cómo-funciona">Cómo funciona</h2>
@@ -3345,7 +3393,7 @@ Presionas Ctrl+O
 <p><strong>cronos</strong> — abre Cronos, la vista del libro en el tiempo, con el editor a la vista (también funciona <code>ver grafo</code>).</p>
 </li>
 <li>
-<p><strong>importar</strong> — importa un archivo <code>.md</code>, <code>.docx</code> o <code>.txt</code> como nueva sesión.</p>
+<p><strong>importar</strong> — importa un archivo <code>.md</code>, <code>.docx</code> o <code>.txt</code> en una carpeta nueva al final del proyecto.</p>
 </li>
 <li>
 <p><strong>personajes</strong> — abre la lista de personajes del proyecto, con sus sinónimos. Ver <a href="#personajes">Personajes</a>.</p>
