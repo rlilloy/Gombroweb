@@ -295,7 +295,7 @@
  ╚██████╔╝╚██████╔╝██║ ╚═╝ ██║██████╔╝██║  ██║╚██████╔╝
   ╚═════╝  ╚═════╝ ╚═╝     ╚═╝╚═════╝ ╚═╝  ╚═╝ ╚═════╝
 </pre>
-<div class="tagline">write, rewrite, choose the best sentence</div>
+<div class="tagline">write like a poet, plot like an engineer</div>
 <div class="version">v1.9.0</div>
 <a class="pdf-link" href="downloads/gombro-manual-en.pdf" target="_blank" rel="noopener">⭳ Download PDF</a>
 </div>
@@ -379,11 +379,12 @@
 <p><img src="media/inicio-crear-proyecto-en.png" alt="Creating a project from the command terminal"></p>
 <p>Gombro creates the project and opens its first session. You can write right away.</p>
 <h3 id="2-write-in-a-session">2. Write in a session</h3>
-<p>A <strong>session</strong> is every time you sit down to write: a scene, a fragment, whatever comes out that day. You don't need to know where the novel is going; you place it in a chapter later.</p>
+<p>A <strong>session</strong> is every time you sit down to write. Over time, each session usually ends up being a chapter of the book. You don't need to know where the novel is going; you place it later.</p>
 <ul>
 <li>Click on the sheet and write. <strong>It saves itself</strong>: there is no save button.</li>
 <li>Leave a blank line and you start a new <strong>paragraph</strong>. The paragraph is Gombro's unit: each one keeps its own versions.</li>
-<li>To start another session: the <strong>+ Session</strong> button above the Explorer, or <code>Ctrl+N</code>.</li>
+<li>Inside the session, the story moves forward in <strong>scenes</strong>. To end a scene and start another, type <code>***</code> on a line by itself or press <code>Ctrl+Shift+K</code>. See <a href="#scenes">Scenes</a>.</li>
+<li>To start another session: the <strong>+ Session</strong> button above the Explorer, or <code>Ctrl+N</code>. The new session appears below the one you have open.</li>
 </ul>
 <h3 id="3-meet-the-four-panels">3. Meet the four panels</h3>
 <p><img src="media/inicio-cuatro-paneles-en.png" alt="The four panels of Gombro: Explorer, editor, cards and terminal"></p>
@@ -395,8 +396,8 @@
 </ol>
 <h3 id="4-put-your-book-in-order">4. Put your book in order</h3>
 <ul>
-<li><strong>Chapters:</strong> right-click a session → <strong>New folder below</strong>. A folder is a chapter; drag sessions into it.</li>
-<li><strong>To move things:</strong> drag sessions and folders wherever you want.</li>
+<li><strong>Chapters and parts:</strong> each session is a chapter. To group chapters into parts (&quot;Part One&quot;, &quot;Part Two&quot;), right-click a session → <strong>New folder below</strong> and drag the sessions into it. Folders are optional.</li>
+<li><strong>To move things:</strong> drag sessions, scenes and folders wherever you want.</li>
 <li><strong>If you made a mistake:</strong> the <strong>↶ ↷</strong> arrows above the Explorer undo and redo everything.</li>
 <li><strong>Deleting is not losing:</strong> whatever you delete goes to the <strong>Trash</strong>, at the bottom of the Explorer, and from there it returns to its place with a right-click.</li>
 </ul>
@@ -429,7 +430,7 @@
 </ul>
 <p>Gombro is an editor for writing, revising and organizing your fiction: a novel, nonfiction or a book of short stories.</p>
 <p>An editor designed to work on the macro and the micro at the same time. The macro is organization and structure: you see all of that in the left panel. The micro happens in the editor, the middle panel.
-There are two more panels: the cards, on the right, to see the summaries of scenes and chapters, and a terminal at the bottom to give Gombro instructions, like creating a new project, changing the interface language, recovering a backup, and so on.</p>
+There are also the cards, which take the place of the text to show you one card per scene, and a terminal at the bottom to give Gombro instructions, like creating a new project, changing the interface language, recovering a backup, and so on.</p>
 <p>The idea, the ethic, is that we use our human writing: perhaps less perfect, but ours.</p>
 <p><img src="media/inicio-crear-proyecto-en.png" alt="Creating a project from the terminal"></p>
 <p>In Gombro everything starts by creating a project (our novel),</p>
@@ -461,7 +462,7 @@ There are two more panels: the cards, on the right, to see the summaries of scen
 <p>Kerouac Mode is activated from the navigation bar with the right mouse button (a tribute to the writer who wrote On the Road on a continuous teletype roll so that his writing would flow without interruption).</p>
 <hr>
 <h2 id="the-four-panels-explorer-editor-cards-and-terminal">The four panels: Explorer, editor, cards and terminal</h2>
-<p>On the left, the Explorer, like the index of your book; in the center, the editor, where you play with words (or they play with you); on the right, the cards, the summary of what you choose in the Explorer (switched on and off with the <strong>Cards</strong> button); and at the bottom, the terminal (not the bus kind) where you give orders (suggestions).
+<p>On the left, the Explorer, like the index of your book; in the center, the editor, where you play with words (or they play with you); the cards, which take the place of the editor and show one card per scene of what you choose in the Explorer (switched on and off with the <strong>Cards</strong> button); and at the bottom, the terminal (not the bus kind) where you give orders (suggestions).
 <img src="media/paste-1780791905376.png" alt=""></p>
 <p><img src="media/paste-1780836867838.png" alt=""> Explorer navigation bar</p>
 <ol>
@@ -481,26 +482,30 @@ There are two more panels: the cards, on the right, to see the summaries of scen
 <li>Handle to enlarge or reduce the size of the writing sheet.</li>
 <li>Horizontal split</li>
 <li>Vertical split</li>
-<li>Cards: switches the cards panel on and off. See <a href="#cards">Cards</a>.</li>
+<li>Cards: switches from the text to the cards and back. See <a href="#cards">Cards</a>.</li>
 <li>Help (?)</li>
 </ol>
 <p><img src="media/cap01-barra-editor.svg" alt="The editor bar with the Cards button"></p>
 <p><em>The editor bar with the Cards button (sketch).</em></p>
 <p>a) <strong>Explorer</strong> — the left panel. List of sessions of the active project. See <a href="#4--the-explorer">Chapter 4</a>.</p>
 <p>b) <strong>Editor</strong> — the central writing area. Each block separated by a blank line is an independent paragraph. See <a href="#3--the-editor">Chapter 3</a>.</p>
-<p>c) <strong>Cards</strong> — the right panel, like Scrivener's Inspector. It shows the card (the summary) of what you select in the Explorer. See <a href="#cards">Cards</a>.</p>
+<p>c) <strong>Cards</strong> — like Scrivener's Corkboard: they take the place of the editor and show one card per scene of what you select in the Explorer. See <a href="#cards">Cards</a>.</p>
 <p>d) <strong>Command terminal</strong> — the panel at the bottom. Press <code>:</code> or <code>/</code> to open it. See <a href="#25--command-terminal-">Chapter 25</a>.</p>
 <p>e) <strong>Status bar</strong> — shows the word count of the active document and access to compile options.</p>
 <h2 id="how-it-all-connects">How it all connects</h2>
-<p>First we create the project, then come the sessions, and these contain paragraphs.</p>
+<p>First we create the project, then come the sessions (the chapters), which are divided into scenes, and the scenes contain paragraphs. If you want to group chapters into parts, folders bring sessions together.</p>
 <pre><code>  ┌─────────────┐
   │   PROJECT   │  ← your body of work (novel, cycle, notebook)
   └──────┬──────┘
-         │  contains
+         │  contains (loose or inside 📁 folders)
     ┌────┴────┬────────┬─────────┐
     ▼         ▼        ▼         ▼
- Session   Session  Session   Session
-    │         │
+ Session   Session  Session   Session     ← 📖 each one, a chapter
+    │
+    │  contains
+    ▼
+ Scene ── Scene ── Scene                  ← 📃 separated by ***
+    │
     │  contains
     ▼
  Paragraph ── version ── version ── version
@@ -538,7 +543,7 @@ There are two more panels: the cards, on the right, to see the summaries of scen
 <p>Press <code>Ctrl+N</code>, or type <code>new</code> in the terminal followed by the name of the session:</p>
 <pre><code>new Arrival at the port
 </code></pre>
-<p>A session is usually a scene. Afterwards, if you want, you put it in a folder, which is the chapter (see <a href="#folders">Folders</a>). To rename it, double-click it in the Explorer.</p>
+<p>A session is usually a chapter, and inside it has its scenes (see <a href="#scenes">Scenes</a>). If you want to group chapters into parts, use a folder (see <a href="#folders">Folders</a>). To rename it, double-click it in the Explorer.</p>
 <h2 id="start-writing">Start writing</h2>
 <p>Click in the editor area and start writing. That's all.</p>
 <p><img src="media/cap02-editor-inicial.png" alt="Full view — Explorer, Editor and Command terminal visible"></p>
@@ -577,6 +582,7 @@ There are two more panels: the cards, on the right, to see the summaries of scen
 <hr>
 <h2 id="3--the-editor">3 — The editor</h2>
 <ul>
+<li><a href="#scenes">Scenes</a></li>
 <li><a href="#formatting-bar">Formatting bar</a></li>
 <li><a href="#context-menu">Context menu</a></li>
 <li><a href="#paragraph-mode-and-sentence-mode">Paragraph mode and sentence mode</a></li>
@@ -589,6 +595,25 @@ There are two more panels: the cards, on the right, to see the summaries of scen
 <p><img src="media/cap03-editor.png" alt="The editor in writing mode — one paragraph per block, active cursor"></p>
 <p>The Editor is where everything happens. It is intentionally austere — no toolbars, no formatting buttons, no rulers. Just the text and you.</p>
 <p>Each block of text separated by a blank line is a <strong>paragraph</strong> — the fundamental unit in Gombro. Paragraphs are saved, versioned, shuffled and tagged individually.</p>
+<h2 id="scenes">Scenes</h2>
+<p>Every session starts in a scene. The scene is the unit of the story, like a document in Scrivener's Binder: a stretch of the story in one place and one time. A session (a chapter) has one or more scenes, and each scene has its paragraphs. What you write before the first separator is the first scene.</p>
+<p><strong>Split a scene.</strong> There are three ways:</p>
+<ol>
+<li>Type <code>***</code> on a line by itself, between two paragraphs. <code>* * *</code>, <code>#</code> and <code>---</code> also work.</li>
+<li>Put the cursor where you want the cut and press <code>Ctrl+Shift+K</code>. If the cursor is in the middle of a paragraph, the paragraph splits in two.</li>
+<li>Right-click in the editor → <strong>📃 Split scene at cursor</strong>.</li>
+</ol>
+<p><strong>Give it a title.</strong> Write the title next to the separator: <code>*** The arrival</code> or <code>The arrival ***</code>. If you don't give it a title, the scene is named after its first three words.</p>
+<p><strong>How it looks.</strong> In the editor, the separator is drawn as a <strong>dotted line</strong>, as in Scrivener, with the title in the middle if it has one. When you put the cursor on that line, the <code>***</code> appears again so you can edit it.</p>
+<pre><code>  …an old buckler, a lean hack, and a greyhound for coursing.
+
+  ┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄  The gentleman  ┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄┄
+
+  You must know, then, that the above-named gentleman
+  whenever he was at leisure…
+</code></pre>
+<p><strong>When compiling.</strong> The <code>***</code> is not printed as is: you choose how the scene break is marked and whether the first line of each scene goes without indentation. See <a href="#paragraphs-and-scene-breaks">Paragraphs and scene breaks</a>.</p>
+<p>To move, merge, duplicate or delete scenes, use the Explorer. See <a href="#scenes-in-the-explorer">Scenes in the Explorer</a>.</p>
 <h2 id="formatting-bar">Formatting bar</h2>
 <p>The editor has a small bar of inline formatting buttons. It appears in the editor's top bar, next to the sheet width controls.</p>
 <p><img src="media/cap03-format-bar.png" alt="Formatting bar — B, I, S, H, link, anchor, footnote buttons"></p>
@@ -755,7 +780,10 @@ There are two more panels: the cards, on the right, to see the summaries of scen
 <p><strong>Add as character</strong> — with a name selected in the text, adds it to the project's list of characters.</p>
 </li>
 <li>
-<p><strong>Split at cursor</strong> (<code>Ctrl+Shift+K</code>) — splits the session in two: everything after the cursor goes to a new session right below, in the same folder, named like the original plus &quot;-1&quot;, ready to rename.</p>
+<p><strong>📃 Split scene at cursor</strong> (<code>Ctrl+Shift+K</code>) — what follows the cursor starts a new scene. See <a href="#scenes">Scenes</a>.</p>
+</li>
+<li>
+<p><strong>Split session at cursor</strong> — splits the session in two: everything after the cursor goes to a new session right below, in the same folder, named like the original plus &quot;-1&quot;, ready to rename.</p>
 </li>
 <li>
 <p><strong>New session from selection</strong> (<code>Alt+Shift+K</code>) — moves the selected paragraphs to a new session below the current one, named after their first words.</p>
@@ -879,6 +907,14 @@ you write → period [.] → it locks → the next one opens
 <td><code>Ctrl+N</code></td>
 </tr>
 <tr>
+<td>Split scene at cursor</td>
+<td><code>Ctrl+Shift+K</code></td>
+</tr>
+<tr>
+<td>New session from selection</td>
+<td><code>Alt+Shift+K</code></td>
+</tr>
+<tr>
 <td>Today's diary session</td>
 <td><code>Ctrl+D</code></td>
 </tr>
@@ -924,6 +960,7 @@ you write → period [.] → it locks → the next one opens
 <h2 id="4--the-explorer">4 — The Explorer</h2>
 <ul>
 <li><a href="#session-accordion">Session accordion</a></li>
+<li><a href="#scenes-in-the-explorer">Scenes in the Explorer</a></li>
 <li><a href="#multiple-selection">Multiple selection</a></li>
 <li><a href="#folders">Folders</a></li>
 <li><a href="#manuscript-research-and-trash">Manuscript, Research and Trash</a></li>
@@ -941,9 +978,9 @@ you write → period [.] → it locks → the next one opens
 <p><img src="media/cap05-explorador.png" alt=""></p>
 <p><em>Figure 4.0 — The Explorer: top bar (a–e) and session list.</em></p>
 <p>The Explorer is the left panel — your list of projects and sessions. The top bar has five controls:</p>
-<p>a) <strong>≡</strong> — Explorer options menu: hide Schrödinger, paths, collections and activate Kerouac Mode. b) <strong>↑</strong> — import an external file (<code>.md</code>, <code>.docx</code>, <code>.txt</code>) into a new folder at the end of the project. c) <strong>📖</strong> — shortcut to the Diary. See <a href="#19--the-diary">Chapter 19</a>. d) <strong>+</strong> — create a new session at the end of the list. <strong>↶ ↷</strong> — undo and redo, next to the +. See <a href="#undo-and-redo-the---arrows">Undo and redo</a>. e) <strong>Statistics</strong> — writing days and total words of the active project. See <a href="#23--hourly-writing-plan">Chapter 23</a>.</p>
+<p>a) <strong>≡</strong> — Explorer options menu: hide Schrödinger, paths, collections and activate Kerouac Mode. b) <strong>↑</strong> — import an external file (<code>.md</code>, <code>.docx</code>, <code>.txt</code>) into a new folder at the end of the project. c) <strong>📖</strong> — shortcut to the Diary. See <a href="#19--the-diary">Chapter 19</a>. d) <strong>+</strong> — create a new session below the one you have open (at the end, if none is open). <strong>↶ ↷</strong> — undo and redo, next to the +. See <a href="#undo-and-redo-the---arrows">Undo and redo</a>. e) <strong>Statistics</strong> — writing days and total words of the active project. See <a href="#23--hourly-writing-plan">Chapter 23</a>.</p>
 <h2 id="session-accordion">Session accordion</h2>
-<p>Each session in the Explorer can be unfolded with its little arrow <strong>▶</strong> to show its paragraphs as a table of contents. The behavior is that of an <strong>accordion</strong> — only one session can be unfolded at a time. As in Scrivener, a click on the name <strong>selects</strong>; unfolding is the arrow's job.</p>
+<p>Each session (📖) in the Explorer can be unfolded with its little arrow <strong>▶</strong> to show its scenes (📃), and each scene its paragraphs, as a table of contents. The behavior is that of an <strong>accordion</strong> — only one session can be unfolded at a time. As in Scrivener, a click on the name <strong>selects</strong>; unfolding is the arrow's job.</p>
 <table>
 <thead>
 <tr>
@@ -958,7 +995,7 @@ you write → period [.] → it locks → the next one opens
 </tr>
 <tr>
 <td>Click on ▶/▼</td>
-<td>Unfolds or folds its paragraphs, without moving the editor</td>
+<td>Unfolds or folds its scenes, without moving the editor</td>
 </tr>
 <tr>
 <td>Click on an outline paragraph</td>
@@ -969,14 +1006,98 @@ you write → period [.] → it locks → the next one opens
 <pre><code>  ACCORDION — only one session open at a time:
 
 ┌──────────────────────────────────────┐
-  │  ▶ Chapter One                       │  ← closed
-  │  ▼ Chapter Two            ← open     │
-  │    · The traveler reached the cast...│  ← paragraph 1
-  │    · Mercedes appeared on the thres..│  ← paragraph 2
-  │    · A vaporous smoke surrounded...  │  ← paragraph 3
-  │  ▶ Chapter Three                     │  ← closed
+  │  ▶ 📖 Chapter One                    │  ← closed
+  │  ▼ 📖 Chapter Two         ← open     │
+  │    ▶ 📃 The traveler rea    3 ¶      │  ← folded scene
+  │    ▼ 📃 Mercedes appear     2 ¶      │  ← unfolded scene
+  │          · Mercedes appeared on...   │  ← paragraph 1
+  │          · A vaporous smoke surr...  │  ← paragraph 2
+  │  ▶ 📖 Chapter Three                  │  ← closed
   └──────────────────────────────────────┘
 </code></pre>
+<h2 id="scenes-in-the-explorer">Scenes in the Explorer</h2>
+<p>When you unfold a session, its scenes appear, <strong>folded</strong>, like the documents in Scrivener's Binder. Each scene shows its title (or its first three words) and how many paragraphs it has. Unfold it with its little arrow to see its paragraphs.</p>
+<p><img src="media/cap04-escenas-explorador-en.png" alt="Scenes in the Explorer: an unfolded session with its scenes, one of them open in paragraphs"></p>
+<pre><code>  ▼ 📖 Chapter VIII
+      ▼ 📃 The windmills              3
+            ¶ At this point they came in sight of thirty…
+            ¶ &quot;What giants?&quot; said Sancho Panza.
+            ¶ &quot;Those thou seest there,&quot; answered his master…
+      ▶ 📃 The Biscayan               5
+  ▶ 📖 Chapter IX
+</code></pre>
+<table>
+<thead>
+<tr>
+<th>Gesture</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Click on the scene</td>
+<td>The editor goes to its first paragraph</td>
+</tr>
+<tr>
+<td>Click on ▶/▼</td>
+<td>Unfolds or folds its paragraphs</td>
+</tr>
+<tr>
+<td><code>Ctrl+click</code></td>
+<td>Adds or removes the scene from the selection</td>
+</tr>
+<tr>
+<td><code>Shift+click</code></td>
+<td>Selects all the scenes between the last click and this one</td>
+</tr>
+<tr>
+<td><code>Ctrl+Shift+M</code></td>
+<td>Merges the selected scenes, like Scrivener's Merge</td>
+</tr>
+<tr>
+<td>Drag a scene</td>
+<td>Moves it whole: to another place in the same session or in another session</td>
+</tr>
+<tr>
+<td>Drop a scene on a folder</td>
+<td>It goes to the end of that folder's last session, and it is still a scene</td>
+</tr>
+</tbody>
+</table>
+<p>The selected scenes have to be in the same session, and to merge them they have to be next to each other.</p>
+<p><strong>The scene menu.</strong> Right-click a scene:</p>
+<p><img src="media/cap04-menu-escena-en.png" alt="Context menu of a scene"></p>
+<pre><code>  ┌────────────────────────────────────┐
+  │ 📃 Add scene below                 │
+  ├────────────────────────────────────┤
+  │ ⧉  Duplicate scene                 │
+  │ 🗑 Delete scene                    │
+  ├────────────────────────────────────┤
+  │ ✦  Event…                          │
+  │ 👤 Character…                      │
+  ├────────────────────────────────────┤
+  │    Merge with previous scene       │
+  │ 📖 Create session from this scene  │
+  └────────────────────────────────────┘
+</code></pre>
+<ul>
+<li><strong>Add scene below</strong> — creates an empty scene below and puts the cursor in it, ready to write.</li>
+<li><strong>Duplicate scene</strong> — creates a copy below. If the scene has a title, the copy takes it with &quot;-1&quot; (&quot;-2&quot; if that already exists), as in Scrivener.</li>
+<li><strong>Delete scene</strong> — removes it from the session. It can be undone.</li>
+<li><strong>Event…</strong> — assigns the scene to an event. See <a href="#the-event-and-its-scenes">The event and its scenes</a>.</li>
+<li><strong>Character…</strong> — assigns a character to the scene by hand. See <a href="#characters">Characters</a>.</li>
+<li><strong>Move to…</strong> — choose an event: the scene goes into that event and moves in the book to the end of its scenes.</li>
+<li><strong>Merge with previous scene</strong> — joins the scene with the one above (disabled on the first scene).</li>
+<li><strong>Create session from this scene</strong> — moves the scene to a new session, right below.</li>
+</ul>
+<p>With several scenes selected, the menu offers <strong>Merge N scenes</strong>.</p>
+<p><strong>Scenes from paragraphs.</strong> Right-click an unfolded paragraph:</p>
+<ul>
+<li><strong>Create scene from this paragraph</strong> (or <strong>Create scene from selection</strong>, if you chose several) — separates them into a scene of their own.</li>
+<li><strong>Split scene here</strong> — the scene ends before this paragraph and another one starts.</li>
+<li><strong>Merge with previous scene</strong> — removes the scene cut that comes before this paragraph.</li>
+</ul>
+<p>The paragraph options appear only when you right-click a paragraph, not a session or a scene.</p>
 <h2 id="multiple-selection">Multiple selection</h2>
 <p>In the Explorer you can select several sessions and folders at once, as in Scrivener. What you select appears in the <a href="#cards">Cards</a> panel.</p>
 <table>
@@ -1006,7 +1127,7 @@ you write → period [.] → it locks → the next one opens
 </tbody>
 </table>
 <h2 id="folders">Folders</h2>
-<p>Sessions can be grouped into folders, like in Scrivener's binder. A folder is a chapter, a part, a block: whatever you want it to be.</p>
+<p>Sessions can be grouped into folders (📁), like in Scrivener's binder. A folder brings chapters together into a part: for example, chapters 1 to 4 in &quot;Part One&quot; and 5 to 7 in &quot;Part Two&quot;. Folders are optional and have a single level: there are no folders inside folders.</p>
 <table>
 <thead>
 <tr>
@@ -1037,7 +1158,7 @@ you write → period [.] → it locks → the next one opens
 </tr>
 <tr>
 <td>Click the folder</td>
-<td>Selects it: the Cards panel shows the chapter and its scenes</td>
+<td>Selects it: the Cards panel shows the folder and its sessions</td>
 </tr>
 <tr>
 <td>Click on ▶/▼</td>
@@ -1115,20 +1236,38 @@ you write → period [.] → it locks → the next one opens
 </ul>
 <p>When you undo, a notice appears at the bottom with what was undone. Inside the editor, <code>Ctrl+Z</code> and <code>Ctrl+Shift+Z</code> keep working for the text.</p>
 <h2 id="cards">Cards</h2>
-<p>Cards are Gombro's corkboard: a short summary of each session, like Scrivener's index cards. They live in a panel on the right, like Scrivener's Inspector, so the editor is never covered. You switch them on and off with the <strong>Cards</strong> button in the editor bar.</p>
-<p><img src="media/cap05-fichas-panel.svg" alt="The Cards panel with a folder selected"></p>
-<p><em>Figure 4.2 — The Cards panel with a folder selected: the chapter's card and, below, the card of each scene (sketch).</em></p>
-<p><strong>What the panel shows: always what is in the Explorer.</strong></p>
+<p>Cards are Gombro's corkboard, like Scrivener's Corkboard: <strong>one card per scene</strong> of what you have selected in the Explorer. The <strong>Cards</strong> button in the editor bar opens them in the place of the text, and the <strong>📝 Text</strong> button goes back to the editor. The text stays loaded underneath: when you go back nothing is lost.</p>
+<p><img src="media/cap04-modo-fichas-en.png" alt="Cards mode: one card per scene, with its session and its event on top"></p>
+<pre><code>  CARDS 3                                           📝 Text
+  ┌──────────────────┐ ┌──────────────────┐ ┌──────────────────┐
+  │ 📖 Chapter I     │ │ 📖 Chapter VIII  │ │ 📖 Chapter VIII  │
+  │                  │ │ ✦ The windmills× │ │                  │
+  │ 📃 The gentleman │ │ 📃 The windmills │ │ 📃 The Biscayan  │
+  │ In a village of  │ │ At this point …  │ │ Along the road   │
+  │ La Mancha …      │ │ &quot;What giants?&quot;   │ │ came two friars  │
+  │ greyhound.       │ │                  │ │ …                │
+  │ gentleman · hack │ │ windmills·Sancho │ │ friars · coach   │
+  └──────────────────┘ └──────────────────┘ └──────────────────┘
+</code></pre>
+<p><strong>Which cards appear: always what is in the Explorer.</strong></p>
 <ul>
-<li>You click on a session → its card.</li>
-<li>You click on a folder → the chapter's card and, below, the card of each scene.</li>
-<li>You select several with <code>Ctrl</code> or <code>Shift</code> → their cards, in the Explorer's order.</li>
-<li>You have a search, a collection or a #hashtag open → one card for each session found.</li>
+<li>You click on a session → one card for each of its scenes.</li>
+<li>You click on a folder → the scenes of all its sessions.</li>
+<li>You select several with <code>Ctrl</code> or <code>Shift</code> → their scenes, in the Explorer's order.</li>
 </ul>
-<p><strong>A scene's card</strong> follows the arc of the scene: how it begins … what happens … how it ends, in about 33 words (the size of a Scrivener index card). Below go the keywords. Gombro picks sentences of yours, it invents nothing. The &quot;…&quot; mark the text left in the middle.</p>
+<p>The cards follow one after another on a single corkboard that fills the width of the window. When you show several sessions, each card carries the name of its own on top (📖). A session without <code>***</code> is a single scene, so it also has its card.</p>
+<p><strong>What a card has.</strong> From top to bottom:</p>
+<ul>
+<li>The scene's <strong>event</strong>, with its color (✦ The battle). It is the first thing you see, because it tells you which stretch of the story it belongs to. If the event reaches it through its session or its folder, it looks fainter. See <a href="#the-event-and-its-scenes">The event and its scenes</a>.</li>
+<li>The scene's <strong>title</strong>: the one you wrote on its <code>***</code> separator, or its first three words.</li>
+<li>A <strong>summary</strong> of the scene with sentences of yours: how it begins … what happens … how it ends. Gombro invents nothing; the &quot;…&quot; mark the text left in the middle.</li>
+<li>The <strong>keywords</strong> and the <strong>characters</strong> that appear in it.</li>
+</ul>
 <pre><code>  ┌─────────────────────────────────────────┐
-  │ 📄 Pochola                              │
+  │ 📖 Pochola                              │
+  │ ✦ Event                              ×  │
   ├─────────────────────────────────────────┤
+  │ 📃 Then, Vorg decided                   │
   │ Then, Vorg decided to put statues       │
   │ of Pochola all over Yermania. … They    │
   │ cut, they fissured, he felt nothing and │
@@ -1138,8 +1277,6 @@ you write → period [.] → it locks → the next one opens
   │ Pochola · Vorg · God · fear · brain     │
   └─────────────────────────────────────────┘
 </code></pre>
-<p><strong>A chapter's card</strong> (a folder) has one line per scene, in order, and the keywords of the whole chapter.</p>
-<p><strong>Your own card.</strong> The automatic one is a draft to get you started. Click on the text of the card and write yours: <code>Ctrl+Enter</code> saves, <code>Esc</code> cancels. From that moment the card is yours and Gombro doesn't generate it again; the <strong>↺</strong> button discards yours and goes back to the automatic one. If you write a scene's card, the chapter's card uses your line.</p>
 <table>
 <thead>
 <tr>
@@ -1149,28 +1286,41 @@ you write → period [.] → it locks → the next one opens
 </thead>
 <tbody>
 <tr>
-<td><strong>Cards</strong> button</td>
-<td>Switches the panel on or off</td>
+<td>Click on a card</td>
+<td>Selects it</td>
 </tr>
 <tr>
-<td>Drag the panel's left edge</td>
-<td>Enlarges or shrinks it; when wide, the cards arrange themselves in columns, like on a corkboard</td>
+<td>Double-click, or <code>Enter</code></td>
+<td>Opens the scene in the text</td>
 </tr>
 <tr>
-<td>Click on a card's text</td>
-<td>Write your own card</td>
+<td>Drag a card</td>
+<td>Moves the scene in the manuscript, before or after another card, also to another session (<code>Ctrl+Z</code> undoes it)</td>
 </tr>
 <tr>
-<td>Click on a card's title</td>
-<td>Opens that session in the editor</td>
+<td><code>Del</code></td>
+<td>Sends the scene to the Trash</td>
 </tr>
 <tr>
-<td><strong>↺</strong></td>
-<td>Discards your card and goes back to the automatic one</td>
+<td>Click on the card's event</td>
+<td>Shows all the cards of that event</td>
+</tr>
+<tr>
+<td><strong>×</strong> next to the event</td>
+<td>Takes the scene out of the event</td>
 </tr>
 </tbody>
 </table>
-<p><strong>A tip:</strong> the card works best with scenes of a few hundred or a few thousand words. A session of 17,000 words doesn't fit in 33: split it into scenes (select paragraphs in the Explorer → right-click → <strong>Create session from selection</strong>) or write its card by hand.</p>
+<p><strong>The card menu.</strong> Right-click a card:</p>
+<ul>
+<li><strong>Reveal in Explorer</strong> — shows the scene's session in the Explorer.</li>
+<li><strong>Open in Text mode</strong> — goes back to the editor, at that scene.</li>
+<li><strong>Move to Trash</strong> — removes the scene. It can be undone.</li>
+<li><strong>Event…</strong> — assigns the scene to an event. See <a href="#the-event-and-its-scenes">The event and its scenes</a>.</li>
+<li><strong>Character…</strong> — assigns a character to the scene by hand. See <a href="#characters">Characters</a>.</li>
+<li><strong>Move to</strong> — moves the scene to the end of another of the sessions you are viewing, or to a <strong>New session from this scene</strong>.</li>
+</ul>
+<p><strong>The cards of an event.</strong> When you click on the event of a card, or on an event's bar in Cronos, the corkboard shows all the scenes of that event, wherever they are in the book. The name of the event appears on top; its <strong>×</strong> goes back to what you had chosen in the Explorer.</p>
 <h2 id="characters">Characters</h2>
 <p>Type <code>characters</code> in the Terminal and the project's list of characters opens. Each character has a name and its <strong>synonyms</strong>: the other names it goes by in the novel.</p>
 <p><img src="media/cap05-personajes.svg" alt="The Characters window"></p>
@@ -1202,9 +1352,10 @@ you write → period [.] → it locks → the next one opens
 <p><strong>Other ways to add characters:</strong></p>
 <ul>
 <li>In the editor, select a name → right-click → <strong>Add as character</strong>.</li>
-<li>Right-click a folder, session or paragraph → <strong>Character…</strong> → type the name at the bottom and press Enter.</li>
+<li>Right-click a folder, session, scene or paragraph → <strong>Character…</strong> → type the name at the bottom and press Enter.</li>
 </ul>
-<p><strong>Assigning a character by hand.</strong> Gombro recognizes a character wherever its name or a synonym appears. When the character is in a scene without being named (&quot;She opened the door&quot;), assign it yourself: right-click the paragraph, session or folder → <strong>Character…</strong> → tick ✓. In the editor, the assigned paragraph shows the character's face at its end.</p>
+<p><strong>Assigning a character by hand.</strong> Gombro recognizes a character wherever its name or a synonym appears. When the character is in a scene without being named (&quot;She opened the door&quot;), assign it yourself: right-click the paragraph, scene, session or folder → <strong>Character…</strong> → tick ✓. In the editor, the assigned paragraph shows the character's face at its end.</p>
+<p><strong>The character's card.</strong> Click a character's name or aliases and its card opens below: write in <strong>Description</strong> who they are and their story. It saves itself.</p>
 <p><strong>Faces in the Explorer.</strong> Each character has a face (🙂, 😎, 🤓…). Folders and sessions show on the right the faces of the characters that appear in them, and each paragraph on the left; if there are more than three, you see &quot;+N&quot;. Hover to see their names. Both the name in the text and hand assignments count.</p>
 <p><strong>Deleting a character.</strong> In the Characters window, click the <strong>×</strong> to the left of the name and confirm. Its hand assignments are deleted too. Gombro won't create two characters with the same name in a project.</p>
 <p>Characters also show up in Cronos. See <a href="#characters-in-cronos">Characters in Cronos</a>.</p>
@@ -1224,7 +1375,11 @@ you write → period [.] → it locks → the next one opens
 <tbody>
 <tr>
 <td>Right-click a session → <strong>Add session below</strong></td>
-<td>Creates a new session immediately below that session, ready to rename</td>
+<td>Creates a new session immediately below that session, with its name plus &quot;-1&quot; (&quot;-2&quot;…). The cursor stays in the editor, ready to write; to rename it, double-click it in the Explorer</td>
+</tr>
+<tr>
+<td>Right-click a scene → <strong>Add scene below</strong></td>
+<td>Creates an empty scene below that scene and puts the cursor in it</td>
 </tr>
 <tr>
 <td>Right-click a paragraph (outline) → <strong>Add paragraph below</strong></td>
@@ -1233,7 +1388,7 @@ you write → period [.] → it locks → the next one opens
 </tbody>
 </table>
 <h2 id="reorder-paragraphs">Reorder paragraphs</h2>
-<p>In a session's expanded outline you can reorder paragraphs with drag &amp; drop, just like sessions:</p>
+<p>In a session's expanded outline you can move paragraphs with drag &amp; drop, just like sessions:</p>
 <table>
 <thead>
 <tr>
@@ -1245,6 +1400,22 @@ you write → period [.] → it locks → the next one opens
 <tr>
 <td>Drag an outline paragraph → drop it in another position</td>
 <td>Moves the paragraph to that position, saves to the DB and reloads the editor</td>
+</tr>
+<tr>
+<td>Drop a paragraph on a paragraph of another session</td>
+<td>Moves it to that session, before the paragraph where you dropped it</td>
+</tr>
+<tr>
+<td>Drop a paragraph on a scene</td>
+<td>Moves it to the end of that scene</td>
+</tr>
+<tr>
+<td>Drop a paragraph on a session</td>
+<td>Moves it to the end of that session</td>
+</tr>
+<tr>
+<td>Drop a paragraph on a folder</td>
+<td>Moves it to the end of that folder's last session</td>
 </tr>
 </tbody>
 </table>
@@ -1416,7 +1587,16 @@ with sentence mode:
 </ul>
 <h2 id="import-md-and-doc-documents">Import md and doc documents</h2>
 <p>Open the project where you want the text and click <code>[↑]</code> in the Explorer header, or type <code>import</code> in the Terminal. It accepts <code>.txt</code>, <code>.md</code> and <code>.docx</code>.</p>
-<p>The file is added <strong>at the end of the open project</strong>, inside a <strong>folder named after the document</strong>. Each heading or scene in the file becomes a session; if the file has chapters, the chapter name goes before the session name: <code>Chapter 1 — Scene</code>. What you already had in the project does not change.</p>
+<p>The file is added <strong>at the end of the open project</strong>, inside a <strong>folder named after the document</strong>. What you already had in the project does not change.</p>
+<p><strong>Chapters.</strong> Each Heading 1 in the file (or Word's &quot;Title&quot; style) becomes a session. If the file has parts, that is, Heading 1 with Heading 2 below it, each Heading 2 is a session and the name of the part goes in front: <code>Part One — Chapter 1</code>. The document's table of contents is not imported: Gombro builds its own.</p>
+<p><strong>Scenes.</strong> Inside each session, Gombro cuts a scene where the file has:</p>
+<ol>
+<li>a separator on a line by itself: <code>***</code>, <code>* * *</code>, <code>#</code> or <code>---</code>;</li>
+<li>a page or section break (in <code>.docx</code>);</li>
+<li>in <code>.docx</code>, more space than usual between two paragraphs (an empty line or a larger &quot;space before&quot;), or an unindented paragraph in a book that indents its paragraphs. That way it recognizes the scenes of a typeset book even if it has no <code>***</code>.</li>
+</ol>
+<p>Verses, block quotes, centered lines and lists don't cut a scene. A separator or a break at the beginning or end of a chapter doesn't leave empty scenes.</p>
+<p><strong><code>.doc</code> files.</strong> Word's old format (97–2003) is not imported: open it in Word and save it as <code>.docx</code>.</p>
 <p>To start a project from a document, create the project first and then import the file. If no project is open, or you are in the Diary, Gombro tells you and imports nothing.</p>
 <h2 id="export-md-and-doc">Export md and doc</h2>
 <pre><code>compile
@@ -1428,6 +1608,7 @@ with sentence mode:
 <ul>
 <li><a href="#available-parts">Available parts</a></li>
 <li><a href="#format">Format</a></li>
+<li><a href="#paragraphs-and-scene-breaks">Paragraphs and scene breaks</a></li>
 <li><a href="#reference">Reference</a></li>
 <li><a href="#where-files-are-saved">Where files are saved</a></li>
 <li><a href="#windows-blocks-saving-in-documents">Windows blocks saving in Documents</a></li>
@@ -1467,7 +1648,7 @@ with sentence mode:
 <tbody>
 <tr>
 <td><strong>The manuscript</strong></td>
-<td>The sessions and folders of the Manuscript, in the Explorer's order. Each folder comes out as a chapter title. What is in Research or in the Trash stays out</td>
+<td>The sessions and folders of the Manuscript, in the Explorer's order. Each folder comes out as a part title. What is in Research or in the Trash stays out</td>
 </tr>
 <tr>
 <td><strong>Collections</strong></td>
@@ -1512,6 +1693,38 @@ with sentence mode:
 <tr>
 <td><strong>HTML (.html)</strong></td>
 <td>Self-contained document — images in base64, no external dependencies</td>
+</tr>
+</tbody>
+</table>
+<h2 id="paragraphs-and-scene-breaks">Paragraphs and scene breaks</h2>
+<p>In Word and HTML, the compile window has two more options, which are saved and apply to every compilation:</p>
+<table>
+<thead>
+<tr>
+<th>Option</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Paragraphs: Book (indented)</strong></td>
+<td>First-line indent, as in a printed book. The first paragraph of each chapter and each scene has no indent</td>
+</tr>
+<tr>
+<td><strong>Paragraphs: Block</strong></td>
+<td>No indent on any paragraph</td>
+</tr>
+<tr>
+<td><strong>Scene break: Blank line</strong></td>
+<td>The <code>***</code> is not printed: a blank line is left between scenes</td>
+</tr>
+<tr>
+<td><strong>Scene break: Centered ornament</strong></td>
+<td>Prints a centered <code>* * *</code></td>
+</tr>
+<tr>
+<td><strong>Scene break: Manuscript</strong></td>
+<td>Prints a centered <code>#</code></td>
 </tr>
 </tbody>
 </table>
@@ -2410,7 +2623,10 @@ cursor in Chapter Two              Explorer
 <li><a href="#paragraph-orbit">Paragraph orbit</a></li>
 <li><a href="#underlining-in-the-editor">Underlining in the Editor</a></li>
 <li><a href="#events-stretches-of-the-story">Events: stretches of the story</a></li>
+<li><a href="#the-event-and-its-scenes">The event and its scenes</a></li>
 <li><a href="#characters-in-cronos">Characters in Cronos</a></li>
+<li><a href="#line-view">Line view</a></li>
+<li><a href="#shared-focus-between-the-spiral-and-the-line">Shared focus between the Spiral and the Line</a></li>
 <li><a href="#cronos-controls">Cronos controls</a></li>
 </ul>
 <blockquote>
@@ -2499,15 +2715,45 @@ cursor in Chapter Two              Explorer
 <ul>
 <li>a <strong>folder</strong> in the Explorer (it covers all its sessions),</li>
 <li>one or more <strong>sessions</strong> (with multiple selection, all of them at once),</li>
+<li>a <strong>scene</strong>, in the Explorer or on its card,</li>
 <li>one or more <strong>paragraphs</strong>, in the editor or in the Explorer's expanded outline.</li>
 </ul>
-<p>The events window opens: tick ✓ the ones that apply, or type a new one at the bottom and press Enter to create it and assign it at once. Each event has its own color and icon (●, ▲, ■…). With ✎ you rename it or change its color; with <strong>×</strong> you delete it from the whole project.</p>
+<p>The events window opens: tick ✓ the ones that apply, or type a new one at the bottom and press Enter to create it and assign it at once. Each event has its own color and icon (●, ▲, ■…). With ✎ you rename it or change its color; with 🗑 you delete it from the whole project.</p>
+<p><strong>A scene goes in a single event.</strong> When you open the window from a scene, you choose one (●), and choosing another moves it to that event. If the scene is already in an event because its session or its folder has it, that event appears with ◐. Click the ◐ to take out only that scene: the rest of the session or folder stays in the event, scene by scene. <code>Ctrl+Z</code> undoes it.</p>
+<p><strong>Events inside events.</strong> An event can have sub-events: in Don Quixote, &quot;The second sally&quot; contains &quot;The windmills&quot; and &quot;The Biscayan&quot;. When you create or edit an event, choose in <strong>Inside</strong> the event that contains it, or <strong>none</strong> to leave it at the top level. In the window, sub-events appear indented under their own. If you delete an event, its sub-events move up one level; they are not lost.</p>
 <p>In the Explorer, folders, sessions and paragraphs with events show a <strong>colored dot</strong>; hover over it to see the event's name. In the editor, the marked paragraph carries the same dot at its end, which is never exported or compiled.</p>
 <p><strong>In Cronos.</strong> Turn on <strong>✦ Events</strong> in the Cronos panel and a chip appears for each event. Each active event is drawn as a <strong>zone</strong> of its color around its sessions, with a <strong>thick dashed line</strong> joining them in book order and its name above the first one. Turn each chip on and off to see one event alone or several at once, and find where they cross.</p>
 <blockquote>
 <p><strong>Example.</strong> &quot;The battle&quot; happens in chapter 8, but chapter 1 remembers it and chapter 4 anticipates it. You assign all three and Cronos shows you, at a glance, how that stretch of the story is spread through the book.</p>
 </blockquote>
 <p>Tables and code blocks can't carry paragraph events.</p>
+<h2 id="the-event-and-its-scenes">The event and its scenes</h2>
+<p>To see and fix everything in an event at once, open its window: in Cronos's line view, right-click the event's bar → <strong>Edit the event and its scenes…</strong>.</p>
+<p><img src="media/cap15-evento-escenas-en.png" alt="An event's window: its name and its place in the tree on top, its scenes below"></p>
+<pre><code>  ┌──────────────────────────────────────────────────┐
+  │ ● ✦ The second sally                           × │
+  ├──────────────────────────────────────────────────┤
+  │ Name       [ The second sally                  ] │
+  │ Color      ● ● ● ● ● ● ● ●                       │
+  │ Inside     [ — none (top level) —            ▾ ] │
+  │ Sub-events ▲ The windmills  ■ The Biscayan       │
+  ├──────────────────────────────────────────────────┤
+  │ ITS SCENES (3)                                   │
+  │ [✓] Chapter VII · The sally                      │
+  │ [✓] Chapter VIII · The windmills  through a sub-event │
+  │ [ ] Chapter X · The Yanguesans     (struck out)  │
+  │ [✓] Chapter XI · The goatherds                   │
+  ├──────────────────────────────────────────────────┤
+  │ 🗑 Delete event                                   │
+  └──────────────────────────────────────────────────┘
+</code></pre>
+<ul>
+<li><strong>On top, the event:</strong> its <strong>Name</strong>, its <strong>Color</strong>, which event it is <strong>Inside</strong> and its <strong>Sub-events</strong>.</li>
+<li><strong>Below, its scenes</strong>, in book order, each with a checkbox. Untick one to take it out of the event: it stays struck out in the list, in case you change your mind; tick it again and it comes back. <strong>Open in the text</strong> takes you to that scene.</li>
+<li>The scenes that come through a sub-event appear without a checkbox: they are removed from that sub-event.</li>
+<li><strong>Delete event</strong> removes it from the whole project, after you confirm.</li>
+</ul>
+<p>A scene can be taken out of its event from three places, and all three do the same thing: the checkbox in this window, the <strong>×</strong> next to the event on the card, and the ◐ or ● in <strong>Event…</strong> on the scene.</p>
 <h2 id="characters-in-cronos">Characters in Cronos</h2>
 <p>Turn on <strong>🙂 Characters</strong> and a chip appears for each character, with its face. As with events, each active character is drawn as a zone around the sessions where it appears.</p>
 <p>A character appears in a session in two ways:</p>
@@ -2517,6 +2763,51 @@ cursor in Chapter Two              Explorer
 </ol>
 <p>When you turn on a character, the editor <strong>marks all its mentions</strong>, name and synonyms, so you find them right away.</p>
 <p>If two or three characters or events start in the same chapter, their names stack one above the other so you can read them all.</p>
+<h2 id="line-view">Line view</h2>
+<p>At the top of Cronos, the <strong>☰ Line</strong> button swaps the spiral for a <strong>timeline</strong>: the book from left to right, with a row for each character, event or keyword you have turned on. <strong>◎ Spiral</strong> goes back to the spiral.</p>
+<p><img src="media/cap15-cronos-linea-en.png" alt="Cronos in line view: the book on top and a row per character, event or keyword"></p>
+<pre><code>               │ Part One                                         │
+  Book         │ I   │ II  │ III │ IV  │ V   │ VI  │ VII │ VIII │
+  ─────────────┼─────┼─────┼─────┼─────┼─────┼─────┼─────┼──────┤
+  ▾ Characters 2
+    🙂 Quixote │ ▮▮  │ ▮▮▮ │ ▮▮  │ ▮▮▮ │ ▮▮  │ ▮   │ ▮▮  │ ▮▮▮  │
+    😎 Sancho  │     │     │     │     │     │     │ ▮▮  │ ▮▮▮  │
+  ▾ Events 1
+    ● Sallies  │     │ ▮▮▮ │ ▮▮▮ │ ▮▮  │ ▮   │     │ ▮▮▮ │ ▮▮▮  │
+  ▾ Keywords 1
+    giants     │     │     │     │     │     │     │     │  4   │
+</code></pre>
+<ul>
+<li>On top goes the <strong>Book</strong>: the folders and, below them, the sessions, each as wide as its text. Click a folder to fold or unfold it; click a session to open it in the editor.</li>
+<li>Each row marks where that character, event or word appears. With enough zoom you see one mark per paragraph; if they don't fit, a number with the mentions. Hover over a cell to see how many mentions there are in how many paragraphs.</li>
+<li>Click a mark to open that paragraph in the editor, with the words underlined. Click a number to open the first appearance; with <strong>‹ ›</strong>, or with <code>Enter</code> and <code>Shift+Enter</code>, you go through the rest. <strong>✕</strong> closes the tour.</li>
+<li>The groups (Characters, Events, Keywords) fold with their little arrow and show their total.</li>
+<li><code>Ctrl</code> + wheel zooms; double-click a chapter to zoom to it; <strong>⊡ Whole book</strong> shows everything again.</li>
+</ul>
+<p><strong>The events layer.</strong> Below the book and the scenes goes the <strong>Events</strong> row: each event is a bar of its color covering the scenes you assigned to it, through its scene, its session, its folder or a paragraph. Since an event doesn't have to be in order, its bar can have gaps and appear in several places in the book. Sub-events go in a row below their own.</p>
+<ul>
+<li>Click a bar to open the event's first scene; with <strong>‹ ›</strong> you go through the rest. If you are in Cards mode, it shows all its cards.</li>
+<li>Right-click a bar: <strong>Show its cards</strong>, <strong>Open in the text</strong> or <strong>Edit the event and its scenes…</strong> (see <a href="#the-event-and-its-scenes">The event and its scenes</a>).</li>
+<li>Each layer (Scenes, Events) has an <strong>eye</strong> 👁 on the left, like the tracks of a video editor: click it to show or hide it. Cronos remembers what you chose.</li>
+</ul>
+<p><img src="media/cap15-cronos-eventos-en.png" alt="Cronos in line view with the events layer: one bar per event and the sub-events below"></p>
+<pre><code>               │ VII        │ VIII       │ IX         │ X          │
+  👁 Scenes     │ 1 │ 2      │ 1 │ 2      │ 1          │ 1 │ 2      │
+  👁 Events     │███ The second sally ██████████████████████████    │
+               │            │▒▒▒ The windmills                     │
+               │            │    ▒▒▒▒ The Biscayan ▒▒▒▒▒           │
+</code></pre>
+<p><strong>Paragraphs or scenes.</strong> The <strong>¶ Paragraphs</strong> and <strong>📃 Scenes</strong> buttons choose how things are counted: one or the other. In <strong>Scenes</strong>, a row of scenes appears below the book, with dotted lines separating the scenes across all the rows, and each cell shows one number per scene. Click a scene in that row to open its first paragraph; double-click to zoom to the scene. A session without <code>***</code> counts as a single scene, so it also works for older projects. Cronos remembers your choice in each project.</p>
+<p><img src="media/cap15-cronos-escenas-en.png" alt="Cronos in line view with Scenes: the row of scenes and the numbers per scene"></p>
+<pre><code>               │ VIII                 │ IX                │
+  Scenes       │ 1 The windmil┆2 The B │ 1 The story       │
+  ─────────────┼──────────────┆────────┼───────────────────┤
+    🙂 Quixote │      6       ┆   4    │        2          │
+    😎 Sancho  │      3       ┆   2    │                   │
+    giants     │      4       ┆        │                   │
+</code></pre>
+<h2 id="shared-focus-between-the-spiral-and-the-line">Shared focus between the Spiral and the Line</h2>
+<p>What you focus on in one view stays focused in the other. If you open a paragraph from the Line and switch to the Spiral, the spiral zooms in on that session, unfolds its orbit and highlights the paragraph. If you click a node in the Spiral and switch to the Line, the line scrolls to that point and marks it.</p>
 <h2 id="cronos-controls">Cronos controls</h2>
 <table>
 <thead>
@@ -2547,8 +2838,28 @@ cursor in Chapter Two              Explorer
 <td><strong>✦ Events</strong> and <strong>🙂 Characters</strong> buttons, then their chips</td>
 </tr>
 <tr>
+<td>Show or hide a layer (Line)</td>
+<td>The layer's eye 👁</td>
+</tr>
+<tr>
+<td>Edit an event (Line)</td>
+<td>Right-click its bar → <strong>Edit the event and its scenes…</strong></td>
+</tr>
+<tr>
 <td>Open a session</td>
 <td>Click the node</td>
+</tr>
+<tr>
+<td>Switch view</td>
+<td><strong>◎ Spiral</strong> / <strong>☰ Line</strong></td>
+</tr>
+<tr>
+<td>Count by paragraphs or scenes (Line)</td>
+<td><strong>¶ Paragraphs</strong> / <strong>📃 Scenes</strong></td>
+</tr>
+<tr>
+<td>Go through appearances (Line)</td>
+<td>Click the number, then <strong>‹ ›</strong> or <code>Enter</code> / <code>Shift+Enter</code></td>
 </tr>
 <tr>
 <td>Zoom</td>
@@ -3484,7 +3795,19 @@ You press Ctrl+O
 </tr>
 <tr>
 <td><code>Ctrl+N</code></td>
-<td>New session (disabled in diary mode)</td>
+<td>New session, below the open one (disabled in diary mode)</td>
+</tr>
+<tr>
+<td><code>Ctrl+Shift+K</code></td>
+<td>Split the scene at the cursor</td>
+</tr>
+<tr>
+<td><code>Alt+Shift+K</code></td>
+<td>New session from the selected paragraphs</td>
+</tr>
+<tr>
+<td><code>Ctrl+Shift+M</code></td>
+<td>Merge the scenes selected in the Explorer</td>
 </tr>
 <tr>
 <td><code>Ctrl+D</code></td>
@@ -3753,7 +4076,7 @@ new La Mancha
 <td>20</td>
 </tr>
 <tr>
-<td>Explorer — unfold paragraphs</td>
+<td>Explorer — unfold scenes</td>
 <td>Click the session's ▶ arrow (one unfolded at a time)</td>
 <td>4</td>
 </tr>
@@ -3794,8 +4117,33 @@ new La Mancha
 </tr>
 <tr>
 <td>Split session at cursor</td>
-<td>Right-click in the editor → Split at cursor, or <code>Ctrl+Shift+K</code></td>
+<td>Right-click in the editor → Split session at cursor</td>
 <td>3</td>
+</tr>
+<tr>
+<td>Scene — split</td>
+<td><code>Ctrl+Shift+K</code>, <code>***</code> on a line by itself, or right-click → Split scene</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Scenes — Explorer</td>
+<td>Unfold a session; right-click the scene for its menu</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Scenes — merge</td>
+<td><code>Ctrl+click</code>/<code>Shift+click</code> on scenes → <code>Ctrl+Shift+M</code></td>
+<td>4</td>
+</tr>
+<tr>
+<td>Scenes — when compiling</td>
+<td>Compile window → Paragraphs / Scene break</td>
+<td>7</td>
+</tr>
+<tr>
+<td>Cronos (line view)</td>
+<td>Cronos → <strong>☰ Line</strong></td>
+<td>15</td>
 </tr>
 <tr>
 <td>Hashtag — filter in Explorer</td>
@@ -4048,6 +4396,7 @@ And Gombrowicz? Kerouac mode.</p>
 <li><a href="#why-it-is-free">Why it is free</a></li>
 <li><a href="#no-account-no-internet-no-ads">No account, no internet, no ads</a></li>
 <li><a href="#if-you-want-to-support-the-project">If you want to support the project</a></li>
+<li><a href="#news-by-email">News by email</a></li>
 <li><a href="#report-a-problem">Report a problem</a></li>
 </ul>
 <p>Gombro is free. It is the full version, with no trial period, no license key and no locked features. It never expires.</p>
@@ -4067,6 +4416,10 @@ And Gombrowicz? Kerouac mode.</p>
 </li>
 </ol>
 <p>Both open <a href="https://ko-fi.com/gombro">ko-fi.com/gombro</a> in your browser.</p>
+<h2 id="news-by-email">News by email</h2>
+<p>The first time you open Gombro, it asks whether you want to receive news by email: tutorials, new features and what's coming. It is voluntary: <strong>No, thanks</strong> closes the invitation and it doesn't come back. If you say yes, type your email and tap <strong>Sign me up</strong>. It is one email a month at most, and you can unsubscribe whenever you want.</p>
+<p>If you said no at the time and change your mind, open Help (<code>F1</code>) and click <strong>✉ News by email</strong>, at the bottom.</p>
+<p>The only thing that leaves your computer is the email you type there. Your texts are never sent.</p>
 <h2 id="report-a-problem">Report a problem</h2>
 <p>If something doesn't work as it should, open Help (<code>F1</code>) and click <strong>🐞 Report a bug</strong>, at the bottom. A very short form opens in your browser: you tell us what happened and leave your email so I can reply.</p>
 <p>You don't have to find out anything technical: Gombro adds the operating system, the Gombro version and the language by itself. It doesn't send your texts or any other data.</p>
