@@ -11,12 +11,12 @@
 </script>
 <meta charset="utf-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Gombro — Software de escritura para novelistas</title>
-<meta name="description" content="Libera la creatividad en tu novela. Software de escritura creativa para organizar, revisar y estructurar novelas, sin nube."/>
-<meta property="og:title" content="Gombro — Software de escritura para novelistas">
+<title>Gombro — El editor que muestra cómo escribiste tu novela</title>
+<meta name="description" content="¿Y si un detector dice que tu libro lo escribió una IA? Gombro es un editor gratuito que guarda un registro con fecha de cómo lo escribiste."/>
+<meta property="og:title" content="Gombro — El editor que muestra cómo escribiste tu novela">
 <meta property="og:url" content="https://gombro.com/index-es.html">
 <meta property="og:type" content="website">
-<meta property="og:description" content="Libera la creatividad en tu novela. Software de escritura creativa para organizar, revisar y estructurar novelas, sin nube.">
+<meta property="og:description" content="¿Y si un detector dice que tu libro lo escribió una IA? Gombro es un editor gratuito que guarda un registro con fecha de cómo lo escribiste.">
 <meta property="og:image" content="https://gombro.com/og-image-es.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -250,6 +250,7 @@ fbq('track', 'PageView');
   "https://gombro.com/media/feat-sessions.png"
  ],
  "featureList": [
+  "Human Trail: un registro fechado y sellado de cómo escribiste el libro",
   "Álgebra Borgiana: variantes abiertas de una frase",
   "Cut-up de Burroughs",
   "Modo Frase",
@@ -278,6 +279,18 @@ fbq('track', 'PageView');
  }
 }
 </script>
+<style>
+#human-trail{padding:96px 0;border-bottom:1px solid var(--rule)}
+.ht-box{max-width:760px;margin:0 auto}
+.ht-box h2{font-family:'Bebas Neue',sans-serif;font-weight:400;font-size:clamp(2.2rem,5vw,3.6rem);line-height:1.05;margin:16px 0 22px}
+.ht-box p:not(.label),.ht-box li{font-size:.98rem;line-height:1.85}
+.ht-box ul{list-style:none;margin:22px 0;padding:0}
+.ht-box li{border-top:1px solid var(--rule);padding:16px 0}
+.ht-box li b{display:block;color:var(--text)}
+.ht-box li,.ht-note{color:var(--muted)}
+.ht-note a{color:var(--text);text-decoration:underline;white-space:nowrap}
+@media(max-width:768px){#human-trail{padding:64px 0}#human-trail .container{padding:0 22px}}
+</style>
 </head>
 <body>
 <nav>
@@ -380,6 +393,14 @@ fbq('track', 'PageView');
         <div class="writer-quote"><p>“Ninguna herramienta se ajustaba a cómo escribo de verdad. Así que construí una.”</p><cite>— Raül Lilloy</cite></div>
         <div class="writer-quote"><p>“Nada se hace solo.”</p><cite>— Raúl Silanes</cite></div>
       </div>
+    </div>
+  </div>
+</section>
+<section id="human-trail">
+  <div class="container">
+    <div class="ht-box"><p class="label">Human Trail</p><h2>¿Y si un detector dice que tu libro lo escribió una IA?</h2><p>Los detectores se equivocan. Con Gombro puedes mostrar cómo lo escribiste.</p>
+      <ul><li><b>Un registro con fecha, desde el día en que lo activas.</b>Gombro toma fotos de tu proyecto mientras crece, y una autoridad independiente sella la fecha de cada una. Nadie puede cambiarlas después, ni siquiera tú.</li><li><b>Cómo entró el texto.</b>Cuánto tecleaste, cuánto pegaste y cuánto moviste dentro de tu propio texto. En Windows, también de qué programa o sitio vino lo que pegaste.</li><li><b>Tu novela no sale de tu computadora.</b>Para ponerle fecha solo sale una huella digital, nunca tu texto.</li></ul>
+      <p class="ht-note">Se activa en cada proyecto, y cualquiera puede comprobar el informe, sin Gombro. <a href="manual-es.html#human-trail">Cómo funciona →</a></p>
     </div>
   </div>
 </section>
